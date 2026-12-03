@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795499368037,
+      "tag": "0000_store_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796272504298,
+      "tag": "0001_next_madrox",
+      "breakpoints": true
+    }
+  ]
+}

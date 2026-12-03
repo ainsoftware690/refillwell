@@ -1,0 +1,22 @@
+[
+  {
+    "question": "How do I find a product?",
+    "answer": "Choose a health category or enter a product name in search. Open a result to see its photo and listed price.",
+    "source": "https://fastescrowrefills.net/index.php/how-we-work-cookie-restriction-mode/"
+  },
+  {
+    "question": "What happens after I check out?",
+    "answer": "Refillwell shows a simulated order confirmation. The reference store describes sending confirmed orders to a pharmacy for fulfillment. Orders placed in this demo stay in your browser.",
+    "source": "https://fastescrowrefills.net/index.php/shipping-policies"
+  },
+  {
+    "question": "Where would I see shipment tracking?",
+    "answer": "The reference store says it posts tracking details in the customer account after dispatch. Demo orders have no shipment or tracking number.",
+    "source": "https://fastescrowrefills.net/index.php/shipping-policies"
+  },
+  {
+    "question": "How can I try a bulk enquiry?",
+    "answer": "Open Bulk order, choose an item and enter a quantity to preview the enquiry. The source store also has a separate bulk-order page.",
+    "source": "https://fastescrowrefills.net/bulkorder"
+  }
+]

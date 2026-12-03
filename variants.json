@@ -1,0 +1,5482 @@
+{
+  "1140": [
+    {
+      "label": "0.15% 15 ml Generic",
+      "price": 20.0
+    },
+    {
+      "label": "0.15% 45 ml Generic",
+      "price": 55.0
+    }
+  ],
+  "1731": [
+    {
+      "label": "Careprost (Bimatoprost Ophthalmic Solution) 4 Bottles",
+      "price": 38.0
+    },
+    {
+      "label": "Careprost (Bimatoprost Ophthalmic Solution) 6 Bottles",
+      "price": 53.0
+    }
+  ],
+  "1175": [
+    {
+      "label": "Eye Drop 1mg/5ml 15ml",
+      "price": 8.0
+    },
+    {
+      "label": "Eye Drop 1mg/5ml 30ml",
+      "price": 15.0
+    }
+  ],
+  "1691": [
+    {
+      "label": "eye drops 0.5% - 5 ml = 3 Bottles",
+      "price": 15.0
+    },
+    {
+      "label": "eye drops 0.5% - 5 ml = 6 Bottles",
+      "price": 28.0
+    },
+    {
+      "label": "eye drops 0.5% - 5 ml = 9 Bottles",
+      "price": 40.0
+    }
+  ],
+  "1457": [
+    {
+      "label": "5m Generic 1 bottle",
+      "price": 5.0
+    },
+    {
+      "label": "5m Generic 3 bottle",
+      "price": 12.0
+    }
+  ],
+  "2040": [
+    {
+      "label": "5 Eye Drop/s",
+      "price": 7.5
+    },
+    {
+      "label": "10 Eye Drop/s",
+      "price": 15.0
+    }
+  ],
+  "927": [
+    {
+      "label": "10mg Generic 30 CAPSULE(S)",
+      "price": 15.0
+    },
+    {
+      "label": "10mg Generic 50 CAPSULE(S)",
+      "price": 24.0
+    },
+    {
+      "label": "10mg Generic 90 CAPSULE(S)",
+      "price": 42.0
+    },
+    {
+      "label": "20mg Generic 30 CAPSULE(S)",
+      "price": 24.0
+    },
+    {
+      "label": "20mg Generic 50 CAPSULE(S)",
+      "price": 38.0
+    },
+    {
+      "label": "20mg Generic 90 CAPSULE(S)",
+      "price": 70.0
+    }
+  ],
+  "1205": [
+    {
+      "label": "Generic 2% Ointment 15 grams",
+      "price": 15.0
+    },
+    {
+      "label": "Generic 2% Ointment 30 grams",
+      "price": 25.0
+    },
+    {
+      "label": "Generic 2% Cream 15 grams",
+      "price": 9.0
+    },
+    {
+      "label": "Generic 2% Cream 30 grams",
+      "price": 15.0
+    }
+  ],
+  "1200": [
+    {
+      "label": "Generic 2.5% w/w Gel 20 grams 3 tubes",
+      "price": 12.0
+    },
+    {
+      "label": "Generic 5% w/w Gel 20 grams 3 tubes",
+      "price": 20.0
+    }
+  ],
+  "1127": [
+    {
+      "label": "20 grams Skin Ointment 4 tubes",
+      "price": 25.0
+    },
+    {
+      "label": "20 grams Skin Ointment 8 tubes",
+      "price": 45.0
+    }
+  ],
+  "1229": [
+    {
+      "label": "0.1% w/v 15 grams Gel 3 tubes",
+      "price": 15.0
+    },
+    {
+      "label": "0.1% w/v 15 grams Gel 6 tubes",
+      "price": 30.0
+    }
+  ],
+  "880": [
+    {
+      "label": "20 mg 30 TABLET(S)",
+      "price": 25.99
+    },
+    {
+      "label": "20 mg 50 TABLET(S)",
+      "price": 36.99
+    },
+    {
+      "label": "20 mg 90 TABLET(S) + 10 FREE!",
+      "price": 62.99
+    },
+    {
+      "label": "20 mg 180 TABLET(S) + 20 FREE!",
+      "price": 115.99
+    },
+    {
+      "label": "5 mg 90 TABLET(S) + 10 FREE!",
+      "price": 44.99
+    },
+    {
+      "label": "5 mg 180 TABLET(S) + 20 FREE!",
+      "price": 76.99
+    }
+  ],
+  "878": [
+    {
+      "label": "Tretinoin Cream 0.025% 30 Grams 2 Tubes",
+      "price": 15.0
+    },
+    {
+      "label": "Tretinoin Cream 0.025% 30 Grams 5 Tubes",
+      "price": 35.0
+    },
+    {
+      "label": "Tretinoin Cream 0.05% 30 Grams 2 Tubes",
+      "price": 17.0
+    },
+    {
+      "label": "Tretinoin Cream 0.05% 30 Grams 5 Tubes",
+      "price": 40.0
+    },
+    {
+      "label": "Tretinoin Gel 0.04% 15 Grams 2 Tubes",
+      "price": 32.0
+    },
+    {
+      "label": "Tretinoin Gel 0.04% 15 Grams 5 Tubes",
+      "price": 75.0
+    },
+    {
+      "label": "Tretinoin Gel 0.1% 15 Grams 2 Tubes",
+      "price": 38.0
+    },
+    {
+      "label": "Tretinoin Gel 0.1% 15 Grams 5 Tubes",
+      "price": 90.0
+    }
+  ],
+  "1255": [
+    {
+      "label": "Soriatane (Acitretin) 10 mg Generic 50 Capsules",
+      "price": 120.0
+    },
+    {
+      "label": "Soriatane (Acitretin) 10 mg Generic 100 Capsules",
+      "price": 230.0
+    }
+  ],
+  "952": [
+    {
+      "label": "Temovate (Dermovate In Canada) 0.05% Ointment 15 Grams 1 Tube",
+      "price": 7.0
+    },
+    {
+      "label": "Temovate (Dermovate In Canada) 0.05% Ointment 30 Grams 1 Tube",
+      "price": 12.0
+    }
+  ],
+  "1904": [
+    {
+      "label": "Tretiheal (Tretinoin) Cream .025% (20gm) 1 Tube + 1 Tube FREE",
+      "price": 4.9
+    },
+    {
+      "label": "Tretiheal (Tretinoin) Cream .025% (20gm) 3 Tube/s + 3 Tube/s FREE",
+      "price": 14.5
+    },
+    {
+      "label": "Tretiheal (Tretinoin) Cream .025% (20gm) 5 Tube/s + 5 Tube/s FREE",
+      "price": 24.5
+    }
+  ],
+  "1912": [
+    {
+      "label": "Tretiheal (Tretinoin) Cream 0.05% (20gm) 1 Tube + 1 Tube FREE",
+      "price": 5.8
+    },
+    {
+      "label": "Tretiheal (Tretinoin) Cream 0.05% (20gm) 3 Tube/s + 3 Tube/s FREE",
+      "price": 17.4
+    },
+    {
+      "label": "Tretiheal (Tretinoin) Cream 0.05% (20gm) 5 Tube/s + 5 Tube/s FREE",
+      "price": 29.0
+    }
+  ],
+  "763": [
+    {
+      "label": "Avodart Dutasteride 0.5 mg 90 TABLET(S) + 10 FREE!",
+      "price": 77.99
+    },
+    {
+      "label": "Avodart Dutasteride 0.5 mg 180 TABLET(S) + 20 FREE!",
+      "price": 144.99
+    },
+    {
+      "label": "Avodart Dutasteride 0.5 mg 100 CAPSULE(S)",
+      "price": 80.99
+    },
+    {
+      "label": "Avodart Dutasteride 0.5 mg 200 CAPSULE(S)",
+      "price": 150.99
+    },
+    {
+      "label": "Avodart Dutasteride 0.5 mg 100 GELCAP(S)",
+      "price": 79.99
+    },
+    {
+      "label": "Avodart Dutasteride 0.5 mg 200 GELCAP(S)",
+      "price": 148.99
+    }
+  ],
+  "2031": [
+    {
+      "label": "1 Bottle",
+      "price": 8.5
+    },
+    {
+      "label": "2 Bottle",
+      "price": 16.0
+    }
+  ],
+  "1092": [
+    {
+      "label": "Finasteride 1 mg 90 TABLET(S)",
+      "price": 42.0
+    },
+    {
+      "label": "Finasteride 1 mg 180 TABLET(S)",
+      "price": 82.0
+    },
+    {
+      "label": "Finasteride 5 mg 90 TABLET(S)",
+      "price": 45.0
+    },
+    {
+      "label": "Finasteride 5 mg 180 TABLET(S)",
+      "price": 90.0
+    }
+  ],
+  "2052": [
+    {
+      "label": "40 Tablets",
+      "price": 102.0
+    },
+    {
+      "label": "60 Tablets",
+      "price": 135.0
+    },
+    {
+      "label": "80 Tablets",
+      "price": 170.0
+    }
+  ],
+  "928": [
+    {
+      "label": "(Pariet In Canada) 10mg Generic 30 TABLET(S)",
+      "price": 20.0
+    },
+    {
+      "label": "(Pariet In Canada) 10mg Generic 90 TABLET(S)",
+      "price": 60.0
+    },
+    {
+      "label": "(Pariet In Canada) 20mg Generic 30 TABLET(S)",
+      "price": 22.0
+    },
+    {
+      "label": "(Pariet In Canada) 20mg Generic 90 TABLET(S)",
+      "price": 65.0
+    }
+  ],
+  "1067": [
+    {
+      "label": "400mg Generic 125 TABLET(S)",
+      "price": 40.0
+    },
+    {
+      "label": "400mg Generic 250 TABLET(S)",
+      "price": 80.0
+    }
+  ],
+  "1147": [
+    {
+      "label": "5mg Generic 30 tablets",
+      "price": 14.0
+    },
+    {
+      "label": "5mg Generic 50 tablets",
+      "price": 23.0
+    },
+    {
+      "label": "5mg Generic 90 tablets",
+      "price": 40.0
+    },
+    {
+      "label": "10 mg Generic 30 tablets",
+      "price": 16.0
+    },
+    {
+      "label": "10 mg Generic 50 tablets",
+      "price": 26.0
+    },
+    {
+      "label": "10 mg Generic 90 tablets",
+      "price": 48.0
+    }
+  ],
+  "1090": [
+    {
+      "label": "400 mg 30 TABLET(S)",
+      "price": 19.99
+    },
+    {
+      "label": "400 mg 50 TABLET(S)",
+      "price": 28.99
+    },
+    {
+      "label": "400 mg 90 TABLET(S) + 10 FREE!",
+      "price": 52.99
+    },
+    {
+      "label": "400 mg 180 TABLET(S) + 20 FREE!",
+      "price": 98.99
+    },
+    {
+      "label": "400 mg 270 TABLET(S) + 30 FREE!",
+      "price": 142.99
+    }
+  ],
+  "515": [
+    {
+      "label": "5 mg 90 TABLET(S) + 10 FREE!",
+      "price": 16.99
+    },
+    {
+      "label": "5 mg 180 TABLET(S) + 20 FREE!",
+      "price": 30.99
+    }
+  ],
+  "1124": [
+    {
+      "label": "750 mg Generic 30 Capsules",
+      "price": 18.0
+    },
+    {
+      "label": "750 mg Generic 50 Capsules",
+      "price": 30.0
+    },
+    {
+      "label": "750 mg Generic 90 Capsules",
+      "price": 54.0
+    }
+  ],
+  "1091": [
+    {
+      "label": "20 mg 50 TABLET(S)",
+      "price": 28.99
+    },
+    {
+      "label": "20 mg 90 TABLET(S) + 10 FREE!",
+      "price": 51.99
+    },
+    {
+      "label": "20 mg 180 TABLET(S) + 20 FREE!",
+      "price": 87.99
+    },
+    {
+      "label": "20 mg 50 TABLET(S)",
+      "price": 28.99
+    },
+    {
+      "label": "20 mg 90 TABLET(S) + 10 FREE!",
+      "price": 51.99
+    },
+    {
+      "label": "20 mg 180 TABLET(S) + 20 FREE!",
+      "price": 87.99
+    },
+    {
+      "label": "40 mg 28 TABLET(S)",
+      "price": 57.99
+    },
+    {
+      "label": "40 mg 56 TABLET(S)",
+      "price": 106.99
+    },
+    {
+      "label": "40 mg 84 TABLET(S)",
+      "price": 148.99
+    }
+  ],
+  "1089": [
+    {
+      "label": "100 mg 30 TABLET(S)",
+      "price": 20.99
+    },
+    {
+      "label": "100 mg 50 TABLET(S)",
+      "price": 34.99
+    },
+    {
+      "label": "100 mg 90 TABLET(S) + 10 FREE!",
+      "price": 59.99
+    },
+    {
+      "label": "100 mg 180 TABLET(S) + 20 FREE!",
+      "price": 108.99
+    },
+    {
+      "label": "100 mg 120 TABLET(S)",
+      "price": 72.99
+    },
+    {
+      "label": "100 mg 30 TABLET(S)",
+      "price": 20.99
+    },
+    {
+      "label": "100 mg 50 TABLET(S)",
+      "price": 34.99
+    },
+    {
+      "label": "100 mg 90 TABLET(S) + 10 FREE!",
+      "price": 59.99
+    },
+    {
+      "label": "100 mg 180 TABLET(S) + 20 FREE!",
+      "price": 108.99
+    },
+    {
+      "label": "100 mg 120 TABLET(S)",
+      "price": 72.99
+    }
+  ],
+  "941": [
+    {
+      "label": "5 Mg Generic 50 TABLET(S)",
+      "price": 10.0
+    },
+    {
+      "label": "5 Mg Generic 100 TABLET(S)",
+      "price": 19.0
+    },
+    {
+      "label": "10 Mg Generic 50 TABLET(S)",
+      "price": 20.0
+    },
+    {
+      "label": "10 Mg Generic 100 TABLET(S)",
+      "price": 38.0
+    }
+  ],
+  "1093": [
+    {
+      "label": "30 mg 50 CAPSULE(S)",
+      "price": 29.99
+    },
+    {
+      "label": "30 mg 90 CAPSULE(S) + 10 FREE!",
+      "price": 54.99
+    },
+    {
+      "label": "30 mg 180 CAPSULE(S) + 20 FREE!",
+      "price": 98.99
+    },
+    {
+      "label": "15 mg Generic 30 Capsules",
+      "price": 9.0
+    },
+    {
+      "label": "15 mg Generic 50 Capsules",
+      "price": 15.0
+    },
+    {
+      "label": "15 mg Generic 90 Capsules",
+      "price": 27.0
+    },
+    {
+      "label": "30 mg Generic 30 Capsules",
+      "price": 15.0
+    },
+    {
+      "label": "30 mg Generic 50 Capsules",
+      "price": 25.0
+    },
+    {
+      "label": "30 mg Generic 90 Capsules",
+      "price": 45.0
+    }
+  ],
+  "1245": [
+    {
+      "label": "4mg Generic 90 tablets",
+      "price": 40.0
+    },
+    {
+      "label": "4mg Generic 180 tablets",
+      "price": 75.0
+    },
+    {
+      "label": "8mg Generic 90 tablets",
+      "price": 55.0
+    },
+    {
+      "label": "8mg Generic 180 tablets",
+      "price": 100.0
+    },
+    {
+      "label": "2mg/ml Generic 10 injection",
+      "price": 18.0
+    }
+  ],
+  "1072": [
+    {
+      "label": "Clonidine 100 mcg 90 TABLET(S) + 10 FREE!",
+      "price": 29.99
+    },
+    {
+      "label": "Clonidine 100 mcg 180 TABLET(S) + 20 FREE!",
+      "price": 51.99
+    }
+  ],
+  "1071": [
+    {
+      "label": "Diovan (Valsartan) 40 mg Generic 30 TABLET(S)",
+      "price": 15.0
+    },
+    {
+      "label": "Diovan (Valsartan) 40 mg Generic 50 TABLET(S)",
+      "price": 25.0
+    },
+    {
+      "label": "Diovan (Valsartan) 80 mg Generic 30 TABLET(S)",
+      "price": 24.0
+    },
+    {
+      "label": "Diovan (Valsartan) 80 mg Generic 50 TABLET(S)",
+      "price": 38.0
+    },
+    {
+      "label": "Diovan (Valsartan) 80 mg Generic 90 TABLET(S)",
+      "price": 70.0
+    },
+    {
+      "label": "Diovan (Valsartan) 160 mg Generic 30 TABLET(S)",
+      "price": 30.0
+    },
+    {
+      "label": "Diovan (Valsartan) 160 mg Generic 50 TABLET(S)",
+      "price": 48.0
+    },
+    {
+      "label": "Diovan (Valsartan) 160 mg Generic 90 TABLET(S)",
+      "price": 85.0
+    },
+    {
+      "label": "Diovan HCTZ (Valsartan + HCTZ) 80 mg + 12.5 mg Generic 30 TABLET(S)",
+      "price": 27.0
+    },
+    {
+      "label": "Diovan HCTZ (Valsartan + HCTZ) 80 mg + 12.5 mg Generic 50 TABLET(S)",
+      "price": 44.0
+    },
+    {
+      "label": "Diovan HCTZ (Valsartan + HCTZ) 80 mg + 12.5 mg Generic 90 TABLET(S)",
+      "price": 75.0
+    },
+    {
+      "label": "Diovan HCTZ (Valsartan + HCTZ) 160 mg + 12.5 mg Generic 30 TABLET(S)",
+      "price": 30.0
+    },
+    {
+      "label": "Diovan HCTZ (Valsartan + HCTZ) 160 mg + 12.5 mg Generic 50 TABLET(S)",
+      "price": 45.0
+    },
+    {
+      "label": "Diovan HCTZ (Valsartan + HCTZ) 160 mg + 12.5 mg Generic 90 TABLET(S)",
+      "price": 85.0
+    }
+  ],
+  "916": [
+    {
+      "label": "(Dideral) (Cardinol) 10mg 30 TABLET(S)",
+      "price": 5.38
+    },
+    {
+      "label": "(Dideral) (Cardinol) 10mg 60 TABLET(S)",
+      "price": 10.76
+    },
+    {
+      "label": "(Dideral) (Cardinol) 10mg 90 TABLET(S)",
+      "price": 16.14
+    },
+    {
+      "label": "(Dideral) (Cardinol) 20mg 30 TABLET(S)",
+      "price": 4.85
+    },
+    {
+      "label": "(Dideral) (Cardinol) 20mg 60 TABLET(S)",
+      "price": 9.7
+    },
+    {
+      "label": "(Dideral) (Cardinol) 20mg 90 TABLET(S)",
+      "price": 14.5
+    },
+    {
+      "label": "(Dideral) (Cardinol) 40mg 90 TABLET(S)",
+      "price": 14.5
+    },
+    {
+      "label": "(Dideral) (Cardinol) 40mg 60 TABLET(S)",
+      "price": 9.7
+    },
+    {
+      "label": "(Dideral) (Cardinol) 40mg 30 TABLET(S)",
+      "price": 4.85
+    },
+    {
+      "label": "(Dideral) (Cardinol) 80mg 30 TABLET(S)",
+      "price": 9.18
+    },
+    {
+      "label": "(Dideral) (Cardinol) 80mg 60 TABLET(S)",
+      "price": 18.36
+    },
+    {
+      "label": "(Dideral) (Cardinol) 80mg 90 TABLET(S)",
+      "price": 27.54
+    }
+  ],
+  "1099": [
+    {
+      "label": "1.5 mg Generic 90 tablets",
+      "price": 35.0
+    },
+    {
+      "label": "1.5 mg Generic 180 tablets",
+      "price": 65.0
+    }
+  ],
+  "1070": [
+    {
+      "label": "Amlodipine 5 mg 90 TABLET(S) + 10 FREE!",
+      "price": 78.99
+    },
+    {
+      "label": "Amlodipine 5 mg 30 TABLET(S)",
+      "price": 33.99
+    },
+    {
+      "label": "Amlodipine 5 mg 50 TABLET(S)",
+      "price": 45.99
+    },
+    {
+      "label": "Amlodipine 5 mg 180 TABLET(S) + 20 FREE!",
+      "price": 137.99
+    },
+    {
+      "label": "Amlodipine 10 mg 90 TABLET(S) + 10 FREE!",
+      "price": 108.99
+    },
+    {
+      "label": "Amlodipine 10 mg 30 TABLET(S)",
+      "price": 40.99
+    },
+    {
+      "label": "Amlodipine 10 mg 50 TABLET(S)",
+      "price": 58.99
+    },
+    {
+      "label": "Amlodipine 10 mg 180 TABLET(S) + 20 FREE!",
+      "price": 190.99
+    }
+  ],
+  "1079": [
+    {
+      "label": "Lisinopril 10 mg 180 TABLET(S) + 20 FREE!",
+      "price": 120.99
+    },
+    {
+      "label": "Lisinopril 10 mg 90 TABLET(S) + 10 FREE!",
+      "price": 65.99
+    },
+    {
+      "label": "2.5 mg GENERIC 30 tablet(s)",
+      "price": 12.0
+    },
+    {
+      "label": "2.5 mg GENERIC 50 tablet(s)",
+      "price": 20.0
+    },
+    {
+      "label": "2.5 mg GENERIC 90 tablet(s)",
+      "price": 36.0
+    },
+    {
+      "label": "5 mg GENERIC 30 tablet(s)",
+      "price": 15.0
+    },
+    {
+      "label": "5 mg GENERIC 50 tablet(s)",
+      "price": 25.0
+    },
+    {
+      "label": "5 mg GENERIC 90 tablet(s)",
+      "price": 45.0
+    },
+    {
+      "label": "10 mg GENERIC 30 tablet(s)",
+      "price": 21.0
+    },
+    {
+      "label": "10 mg GENERIC 90 tablet (s)",
+      "price": 63.0
+    },
+    {
+      "label": "Prinivil H (Lisinopril + HCTZ) 5mg + 12.5 mg GENERIC 30 tablet(s)",
+      "price": 21.0
+    },
+    {
+      "label": "Prinivil H (Lisinopril + HCTZ) 5mg + 12.5 mg GENERIC 50 tablet(s)",
+      "price": 35.0
+    },
+    {
+      "label": "Prinivil H (Lisinopril + HCTZ) 5mg + 12.5 mg GENERIC 90 tablet(s)",
+      "price": 63.0
+    }
+  ],
+  "1945": [
+    {
+      "label": "Telmaheal 40 mg 30 tablets",
+      "price": 13.0
+    },
+    {
+      "label": "Telmaheal 40 mg 60 tablets",
+      "price": 26.0
+    },
+    {
+      "label": "Telmaheal 40 mg 90 tablets",
+      "price": 39.0
+    }
+  ],
+  "1068": [
+    {
+      "label": "10 mg 90 TABLET(S) + 10 FREE!",
+      "price": 30.99
+    },
+    {
+      "label": "10 mg 180 TABLET(S) + 20 FREE!",
+      "price": 57.99
+    },
+    {
+      "label": "2.5 mg Generic 30 tablet(s)",
+      "price": 9.0
+    },
+    {
+      "label": "2.5 mg Generic 50 tablet(s)",
+      "price": 15.0
+    },
+    {
+      "label": "2.5 mg Generic 90 tablet(s)",
+      "price": 27.0
+    },
+    {
+      "label": "5 mg Generic 30 tablet(s)",
+      "price": 15.0
+    },
+    {
+      "label": "5 mg Generic 50 tablet(s)",
+      "price": 25.0
+    },
+    {
+      "label": "5 mg Generic 90 tablet(s)",
+      "price": 45.0
+    },
+    {
+      "label": "10 mg Generic 30 tablet(s)",
+      "price": 21.0
+    },
+    {
+      "label": "10 mg Generic 50 tablet(s)",
+      "price": 35.0
+    },
+    {
+      "label": "10 mg Generic 90 tablet(s)",
+      "price": 63.0
+    }
+  ],
+  "1180": [
+    {
+      "label": "10 mg Generic 90 tablets",
+      "price": 25.0
+    },
+    {
+      "label": "10 mg Generic 180 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "20 mg Generic 90 tablets",
+      "price": 40.0
+    },
+    {
+      "label": "20 mg Generic 180 tablets",
+      "price": 70.0
+    }
+  ],
+  "912": [
+    {
+      "label": "Zebeta (Monocor In Canada) (Concor) 10mg 30 TABLET(S)",
+      "price": 15.1
+    },
+    {
+      "label": "Zebeta (Monocor In Canada) (Concor) 10mg 60 TABLET(S)",
+      "price": 30.2
+    },
+    {
+      "label": "Zebeta (Monocor In Canada) (Concor) 5mg 30 TABLET(S)",
+      "price": 11.11
+    },
+    {
+      "label": "Zebeta (Monocor In Canada) (Concor) 5mg 60 TABLET(S)",
+      "price": 22.22
+    },
+    {
+      "label": "Zebeta (Monocor In Canada) (Concor) 10mg 90 TABLET(S)",
+      "price": 45.3
+    },
+    {
+      "label": "Zebeta (Monocor In Canada) (Concor) 5mg 90 TABLET(S)",
+      "price": 33.33
+    }
+  ],
+  "1279": [
+    {
+      "label": "60mg Generic 30 tablets",
+      "price": 6.0
+    },
+    {
+      "label": "60mg Generic 50 tablets",
+      "price": 7.0
+    },
+    {
+      "label": "120mg Generic 30 tablets",
+      "price": 9.0
+    },
+    {
+      "label": "120mg Generic 50 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "180mg Generic 30 tablets",
+      "price": 21.0
+    },
+    {
+      "label": "180mg Generic 50 tablets",
+      "price": 35.0
+    }
+  ],
+  "2027": [
+    {
+      "label": "30 Respules",
+      "price": 13.0
+    },
+    {
+      "label": "60 Respules",
+      "price": 22.0
+    },
+    {
+      "label": "90 Respules",
+      "price": 30.0
+    }
+  ],
+  "1187": [
+    {
+      "label": "Generic Dexamethasone 0.5 mg 100 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "Generic Dexamethasone 1 mg 100 tablets",
+      "price": 16.0
+    },
+    {
+      "label": "Generic Dexamethasone 4 mg/ml/2ml 10 Injections",
+      "price": 18.0
+    }
+  ],
+  "764": [
+    {
+      "label": "Fluticasone 50 mcg 30 DOSE(S)",
+      "price": 10.0
+    },
+    {
+      "label": "Fluticasone 50 mcg 60 DOSE(S)",
+      "price": 20.0
+    },
+    {
+      "label": "Fluticasone 50 mcg 90 DOSE(S)",
+      "price": 29.0
+    },
+    {
+      "label": "Fluticasone inhaler 125 mcg/100 Dose 100 DOSE(S)",
+      "price": 36.99
+    }
+  ],
+  "946": [
+    {
+      "label": "with hand inhaler 100 MCG GENERIC 30 CAPSULE(S)",
+      "price": 18.0
+    },
+    {
+      "label": "with hand inhaler 100 MCG GENERIC 50 CAPSULE(S)",
+      "price": 28.0
+    },
+    {
+      "label": "with hand inhaler 100 MCG GENERIC 90 CAPSULE(S)",
+      "price": 50.0
+    }
+  ],
+  "759": [
+    {
+      "label": "40 Im Inj 1 ml 1 VIAL",
+      "price": 20.0
+    },
+    {
+      "label": "40 Im Inj 1 ml 3 VIAL",
+      "price": 55.99
+    },
+    {
+      "label": "40 Im Inj 1 ml 5 VIAL",
+      "price": 83.99
+    }
+  ],
+  "1232": [
+    {
+      "label": "5 mg Generic 50 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "10 mg Generic 50 tablets",
+      "price": 16.0
+    }
+  ],
+  "757": [
+    {
+      "label": "4 mg 100 TABLET(S)",
+      "price": 24.99
+    },
+    {
+      "label": "4 mg 200 TABLET(S)",
+      "price": 44.99
+    }
+  ],
+  "1169": [
+    {
+      "label": "10 mg Generic 30 tabs",
+      "price": 6.0
+    },
+    {
+      "label": "10 mg Generic 50 tabs",
+      "price": 10.0
+    },
+    {
+      "label": "10 mg Generic 90 tabs",
+      "price": 18.0
+    }
+  ],
+  "874": [
+    {
+      "label": "10MG GENERIC 50 tablets",
+      "price": 24.0
+    },
+    {
+      "label": "10MG GENERIC = 100 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "KETOROLAC IM INJ 30MG/ML5 ampules",
+      "price": 22.0
+    }
+  ],
+  "766": [
+    {
+      "label": "250 mg 10 TABLET(S)",
+      "price": 10.0
+    },
+    {
+      "label": "250 mg 20 TABLET(S)",
+      "price": 17.0
+    },
+    {
+      "label": "250 mg 30 TABLET(S)",
+      "price": 23.5
+    },
+    {
+      "label": "500 mg 5 TABLET(S)",
+      "price": 9.0
+    },
+    {
+      "label": "500 mg10 TABLET(S)",
+      "price": 18.0
+    },
+    {
+      "label": "500 mg 15 TABLET(S)",
+      "price": 26.0
+    },
+    {
+      "label": "500 mg 20 TABLET(S)",
+      "price": 34.0
+    },
+    {
+      "label": "500 mg 25 TABLET(S)",
+      "price": 42.0
+    },
+    {
+      "label": "500 mg 30 TABLET(S)",
+      "price": 46.0
+    },
+    {
+      "label": "1000 mg 10 TABLET(S)",
+      "price": 22.0
+    },
+    {
+      "label": "1000 mg 20 TABLET(S)",
+      "price": 40.0
+    },
+    {
+      "label": "1000 mg 30 TABLET(S)",
+      "price": 58.0
+    }
+  ],
+  "2048": [
+    {
+      "label": "28 Tablets",
+      "price": 5.0
+    },
+    {
+      "label": "56 Tablets",
+      "price": 9.5
+    },
+    {
+      "label": "84 Tablets",
+      "price": 14.0
+    }
+  ],
+  "899": [
+    {
+      "label": "375 mg 30 TABLET(S)",
+      "price": 34.0
+    },
+    {
+      "label": "375 mg 60 TABLET(S)",
+      "price": 67.0
+    },
+    {
+      "label": "375 mg 90 TABLET(S)",
+      "price": 99.0
+    },
+    {
+      "label": "625 mg 30 TABLET(S)",
+      "price": 18.0
+    },
+    {
+      "label": "625 mg 60 TABLET(S)",
+      "price": 36.0
+    },
+    {
+      "label": "625 mg 90 TABLET(S)",
+      "price": 54.0
+    },
+    {
+      "label": "1000 mg 30 TABLET(S)",
+      "price": 55.0
+    },
+    {
+      "label": "1000 mg 60 TABLET(S)",
+      "price": 100.0
+    },
+    {
+      "label": "1000 mg 90 TABLET(S)",
+      "price": 140.0
+    }
+  ],
+  "877": [
+    {
+      "label": "250 mg 32 TABLET(S)",
+      "price": 68.0
+    },
+    {
+      "label": "250 mg 64 TABLET(S)",
+      "price": 134.0
+    },
+    {
+      "label": "250 mg 128 TABLET(S)",
+      "price": 265.0
+    },
+    {
+      "label": "500 mg 32 TABLET(S)",
+      "price": 130.0
+    },
+    {
+      "label": "500 mg 64 TABLET(S)",
+      "price": 260.0
+    },
+    {
+      "label": "500 mg 128 TABLET(S)",
+      "price": 526.0
+    }
+  ],
+  "1874": [
+    {
+      "label": "Cepodem (Cefpodoxime) 100 mg Generic 100 tabs",
+      "price": 12.5
+    },
+    {
+      "label": "Cepodem (Cefpodoxime) 100 mg Generic 200 tabs",
+      "price": 25.0
+    },
+    {
+      "label": "Cepodem (Cefpodoxime) 200 mg Generic 100 tabs",
+      "price": 15.0
+    },
+    {
+      "label": "Cepodem (Cefpodoxime) 200 mg Generic 200 tabs",
+      "price": 30.0
+    }
+  ],
+  "2037": [
+    {
+      "label": "30 Tablets",
+      "price": 48.0
+    },
+    {
+      "label": "60 Tablets",
+      "price": 90.0
+    },
+    {
+      "label": "90 Tablets",
+      "price": 130.0
+    }
+  ],
+  "2057": [
+    {
+      "label": "Cipmox 250mg - 30 Tablet",
+      "price": 4.0
+    },
+    {
+      "label": "Cipmox 250mg - 60 Tablet",
+      "price": 8.0
+    },
+    {
+      "label": "Cipmox 250mg - 90 Tablet",
+      "price": 12.0
+    }
+  ],
+  "902": [
+    {
+      "label": "250 mg 30 TABLET(S)",
+      "price": 9.0
+    },
+    {
+      "label": "250 mg 60 TABLET(S)",
+      "price": 17.0
+    },
+    {
+      "label": "250 mg 90 TABLET(S)",
+      "price": 26.0
+    },
+    {
+      "label": "500 mg 30 TABLET(S)",
+      "price": 16.0
+    },
+    {
+      "label": "500 mg 60 TABLET(S)",
+      "price": 30.0
+    },
+    {
+      "label": "500 mg 90 TABLET(S)",
+      "price": 45.0
+    },
+    {
+      "label": "750 mg 30 TABLET(S)",
+      "price": 21.0
+    },
+    {
+      "label": "750 mg 60 TABLET(S)",
+      "price": 40.5
+    },
+    {
+      "label": "750 mg 90 TABLET(S)",
+      "price": 61.0
+    },
+    {
+      "label": "1000 mg 30 TABLET(S)",
+      "price": 34.0
+    },
+    {
+      "label": "1000 mg 60 TABLET(S)",
+      "price": 67.2
+    },
+    {
+      "label": "1000 mg 90 TABLET(S)",
+      "price": 100.0
+    }
+  ],
+  "2153": [
+    {
+      "label": "20 Tablet/s + 10 Tablet/s FREE",
+      "price": 40.0
+    },
+    {
+      "label": "40 Tablet/s + 10 Tablet/s FREE",
+      "price": 60.0
+    },
+    {
+      "label": "60 Tablet/s + 10 Tablet/s FREE",
+      "price": 95.0
+    }
+  ],
+  "2157": [
+    {
+      "label": "20 Tablet/s + 10 Tablet/s FREE",
+      "price": 45.0
+    },
+    {
+      "label": "40 Tablet/s + 10 Tablet/s FREE",
+      "price": 65.0
+    },
+    {
+      "label": "60 Tablet/s + 10 Tablet/s FREE",
+      "price": 100.0
+    }
+  ],
+  "2161": [
+    {
+      "label": "20 Tablet/s + 10 Tablet/s FREE",
+      "price": 50.0
+    },
+    {
+      "label": "40 Tablet/s + 10 Tablet/s FREE",
+      "price": 75.0
+    },
+    {
+      "label": "60 Tablet/s + 10 Tablet/s FREE",
+      "price": 110.0
+    }
+  ],
+  "1183": [
+    {
+      "label": "DOXINE (DOXYCYCLINE) (HYCLATE) 100MG GENERIC 100 pills",
+      "price": 32.0
+    },
+    {
+      "label": "DOXINE (DOXYCYCLINE) (HYCLATE) 100MG GENERIC 100 Capsules",
+      "price": 32.0
+    }
+  ],
+  "1435": [
+    {
+      "label": "250 mg Generic 50 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "250 mg Generic 90 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "500 mg Generic 50 tablets",
+      "price": 25.0
+    },
+    {
+      "label": "500 mg Generic 90 tablets",
+      "price": 45.0
+    }
+  ],
+  "1958": [
+    {
+      "label": "Imect 3mg 20 Tablet/s",
+      "price": 20.0
+    },
+    {
+      "label": "Imect 3mg 40 Tablet/s",
+      "price": 38.0
+    },
+    {
+      "label": "Imect 3mg 60 Tablet/s",
+      "price": 57.0
+    },
+    {
+      "label": "Imect 12mg 20 Tablet/s",
+      "price": 30.0
+    },
+    {
+      "label": "Imect 12mg 40 Tablet/s",
+      "price": 58.0
+    },
+    {
+      "label": "Imect 12mg 60 Tablet/s",
+      "price": 87.0
+    }
+  ],
+  "2149": [
+    {
+      "label": "Iverheal (Ivermectin) 6 MG 20 Tablet/s + 10 Tablet/s FREE",
+      "price": 25.0
+    },
+    {
+      "label": "Iverheal (Ivermectin) 6 MG 40 Tablet/s + 10 Tablet/s FREE",
+      "price": 45.0
+    },
+    {
+      "label": "Iverheal (Ivermectin) 6 MG 60 Tablet/s + 10 Tablet/s FREE",
+      "price": 60.0
+    }
+  ],
+  "767": [
+    {
+      "label": "250 mg 30 Caps",
+      "price": 8.0
+    },
+    {
+      "label": "250 mg 60 Caps",
+      "price": 14.0
+    },
+    {
+      "label": "250 mg 90 Caps",
+      "price": 21.0
+    },
+    {
+      "label": "500 mg 30 Caps",
+      "price": 21.8
+    },
+    {
+      "label": "500 mg 60 Caps",
+      "price": 42.4
+    },
+    {
+      "label": "500 mg 90 Caps",
+      "price": 64.0
+    }
+  ],
+  "905": [
+    {
+      "label": "500 mg 180 TABLET(S) + 20 FREE!",
+      "price": 334.99
+    },
+    {
+      "label": "500 mg 30 TABLET(S)",
+      "price": 59.99
+    }
+  ],
+  "1509": [
+    {
+      "label": "100 mg Generic 50 tablets",
+      "price": 39.0
+    },
+    {
+      "label": "100 mg Generic 100 tablets",
+      "price": 75.0
+    }
+  ],
+  "1977": [
+    {
+      "label": "400 mg 50 Tablet/s",
+      "price": 2.1
+    },
+    {
+      "label": "400 mg 200 Tablet/s",
+      "price": 8.0
+    },
+    {
+      "label": "Metrogyl Gel (Metronidazole 2%) 30 grams 1 tube",
+      "price": 2.0
+    },
+    {
+      "label": "Metrogyl Gel (Metronidazole 2%) 30 grams 5 tube",
+      "price": 10.0
+    }
+  ],
+  "1428": [
+    {
+      "label": "200mg Generic 30 tablets",
+      "price": 36.0
+    },
+    {
+      "label": "200mg Generic 50 tablets",
+      "price": 55.0
+    }
+  ],
+  "898": [
+    {
+      "label": "250 mg 30 TABLET(S)",
+      "price": 4.0
+    },
+    {
+      "label": "250 mg 60 TABLET(S)",
+      "price": 8.0
+    },
+    {
+      "label": "250 mg 90 TABLET(S)",
+      "price": 12.0
+    },
+    {
+      "label": "500 mg 30 TABLET(S)",
+      "price": 10.0
+    },
+    {
+      "label": "500 mg 60 TABLET(S)",
+      "price": 21.0
+    },
+    {
+      "label": "500 mg 90 TABLET(S)",
+      "price": 32.0
+    }
+  ],
+  "2000": [
+    {
+      "label": "G 200 Mg 100 tabs",
+      "price": 32.0
+    },
+    {
+      "label": "G 400 Mg 100 tabs",
+      "price": 52.0
+    },
+    {
+      "label": "G 800 Mg 100 tabs",
+      "price": 72.0
+    }
+  ],
+  "1601": [
+    {
+      "label": "Rocephin (ceftriaxone) 250mg generic 1 vial",
+      "price": 8.0
+    },
+    {
+      "label": "Rocephin (ceftriaxone) 500mg generic 1 vial",
+      "price": 16.0
+    },
+    {
+      "label": "Rocephin (ceftriaxone) 1000mg generic 1 vial",
+      "price": 35.0
+    }
+  ],
+  "936": [
+    {
+      "label": "150 mg Generic 50 TABLET(S)",
+      "price": 15.0
+    },
+    {
+      "label": "150 mg Generic 90 TABLET(S)",
+      "price": 27.0
+    }
+  ],
+  "901": [
+    {
+      "label": "200 mg 50 TABLET(S)",
+      "price": 104.99
+    },
+    {
+      "label": "200 mg 90 TABLET(S) + 10 FREE!",
+      "price": 199.99
+    },
+    {
+      "label": "200 mg 180 TABLET(S) + 20 FREE!",
+      "price": 368.99
+    },
+    {
+      "label": "200 mg 30 TABLET(S)",
+      "price": 72.99
+    }
+  ],
+  "1074": [
+    {
+      "label": "Xifaxan (Rifaximin) 200 mg 60 TABLET(S)",
+      "price": 102.6
+    },
+    {
+      "label": "Xifaxan (Rifaximin) 200 mg 90 TABLET(S)",
+      "price": 153.9
+    },
+    {
+      "label": "Xifaxan (Rifaximin) 400 mg 30 TABLET(S)",
+      "price": 64.8
+    },
+    {
+      "label": "Xifaxan (Rifaximin) 400 mg 60 TABLET(S)",
+      "price": 129.6
+    },
+    {
+      "label": "Xifaxan (Rifaximin) 400 mg 90 TABLET(S)",
+      "price": 194.4
+    }
+  ],
+  "908": [
+    {
+      "label": "Anastozole 1 mg 30 TABLETS",
+      "price": 28.99
+    },
+    {
+      "label": "Anastozole 1 mg 60 TABLETS",
+      "price": 58.98
+    }
+  ],
+  "1383": [
+    {
+      "label": "25mg Generic 30 tabs",
+      "price": 170.0
+    },
+    {
+      "label": "25mg Generic 30 tabs",
+      "price": 170.0
+    }
+  ],
+  "950": [
+    {
+      "label": "2.5 mg Generic 10 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "2.5 mg Generic 50 tablets",
+      "price": 72.0
+    },
+    {
+      "label": "5 mg Generic 10 tablets",
+      "price": 25.0
+    },
+    {
+      "label": "5 mg Generic 50 tablets",
+      "price": 110.0
+    }
+  ],
+  "906": [
+    {
+      "label": "Hydroxyurea 500 mg 50 CAPSULE(S)",
+      "price": 43.99
+    },
+    {
+      "label": "Hydroxyurea 500 mg 100 CAPSULE(S)",
+      "price": 78.99
+    },
+    {
+      "label": "Hydroxyurea 500 mg 200 CAPSULE(S)",
+      "price": 148.99
+    }
+  ],
+  "907": [
+    {
+      "label": "Tamoxifen 10 mg 90 TABLET(S) + 10 FREE!",
+      "price": 38.99
+    },
+    {
+      "label": "Tamoxifen 20 mg 90 TABLET(S) + 10 FREE!",
+      "price": 49.99
+    },
+    {
+      "label": "Tamoxifen 10 mg 180 TABLET(S) + 20 FREE!",
+      "price": 66.99
+    },
+    {
+      "label": "Tamoxifen 20 mg 180 TABLET(S) + 20 FREE!",
+      "price": 91.99
+    }
+  ],
+  "940": [
+    {
+      "label": "2.5 Mg Generic 30 TABLET(S)",
+      "price": 6.5
+    },
+    {
+      "label": "2.5 Mg Generic 50 TABLET(S)",
+      "price": 10.0
+    },
+    {
+      "label": "2.5 Mg Generic 90 TABLET(S)",
+      "price": 17.5
+    },
+    {
+      "label": "10 Mg Generic 30 TABLET(S)",
+      "price": 15.0
+    },
+    {
+      "label": "10 Mg Generic 50 TABLET(S)",
+      "price": 25.0
+    },
+    {
+      "label": "10 Mg Generic 90 TABLET(S)",
+      "price": 40.0
+    }
+  ],
+  "921": [
+    {
+      "label": "100 mg 90 TABLET(S) + 10 FREE!",
+      "price": 99.99
+    },
+    {
+      "label": "100 mg 180 TABLET(S) + 20 FREE!",
+      "price": 189.99
+    }
+  ],
+  "1869": [
+    {
+      "label": "200 mg 50 TABLET(S)",
+      "price": 20.0
+    },
+    {
+      "label": "200 mg 100 TABLET(S)",
+      "price": 35.0
+    },
+    {
+      "label": "200 mg 200 TABLET(S)",
+      "price": 75.0
+    },
+    {
+      "label": "400 mg 50 TABLET(S)",
+      "price": 30.0
+    },
+    {
+      "label": "400 mg 100 TABLET(S)",
+      "price": 55.0
+    },
+    {
+      "label": "400 mg 200 TABLET(S)",
+      "price": 105.0
+    }
+  ],
+  "1323": [
+    {
+      "label": "600mg + 300 mg Generic",
+      "price": 197.0
+    },
+    {
+      "label": "600mg + 300 mg Generic",
+      "price": 197.0
+    }
+  ],
+  "1268": [
+    {
+      "label": "300 mg Generic 100 tablets",
+      "price": 35.0
+    },
+    {
+      "label": "600 mg Generic 100 tablets",
+      "price": 67.0
+    }
+  ],
+  "1258": [
+    {
+      "label": "100 mg Generic 50 capsules",
+      "price": 20.0
+    },
+    {
+      "label": "300 mg Generic 50 capsules",
+      "price": 69.0
+    }
+  ],
+  "875": [
+    {
+      "label": "100mg Generic 10 Caps",
+      "price": 10.0
+    },
+    {
+      "label": "100mg Generic 20 Caps",
+      "price": 20.0
+    }
+  ],
+  "1326": [
+    {
+      "label": "300 mg generic 30 tablets",
+      "price": 100.0
+    },
+    {
+      "label": "300 mg generic 30 tablets",
+      "price": 100.0
+    }
+  ],
+  "1221": [
+    {
+      "label": "25 mg Generic 50 tablets",
+      "price": 20.0
+    },
+    {
+      "label": "25 mg Generic 100 tablets",
+      "price": 40.0
+    },
+    {
+      "label": "50 mg Generic 50 tablets",
+      "price": 35.0
+    },
+    {
+      "label": "50 mg Generic 100 tablets",
+      "price": 68.0
+    },
+    {
+      "label": "75 mg Generic 50 tablets",
+      "price": 40.0
+    },
+    {
+      "label": "75 mg Generic 100 tablets",
+      "price": 75.0
+    }
+  ],
+  "862": [
+    {
+      "label": "25 mg 90 TABLET(S) + 10 FREE!",
+      "price": 16.99
+    },
+    {
+      "label": "25 mg 180 TABLET(S) + 20 FREE!",
+      "price": 29.99
+    },
+    {
+      "label": "25 mg 270 TABLET(S) + 30 FREE!",
+      "price": 41.99
+    }
+  ],
+  "945": [
+    {
+      "label": "10mg Generic 100 Pills",
+      "price": 48.0
+    },
+    {
+      "label": "10mg Generic = 50 Pills",
+      "price": 25.0
+    }
+  ],
+  "866": [
+    {
+      "label": "20 mg 90 TABLET(S) + 10 FREE!",
+      "price": 48.99
+    },
+    {
+      "label": "20 mg 180 TABLET(S) + 20 FREE!",
+      "price": 91.99
+    },
+    {
+      "label": "10 mg 90 TABLET(S) + 10 FREE!",
+      "price": 38.99
+    },
+    {
+      "label": "10 mg 180 TABLET(S) + 10 FREE!",
+      "price": 65.99
+    }
+  ],
+  "867": [
+    {
+      "label": "30 mg 100 CAPSULE(S)",
+      "price": 103.99
+    },
+    {
+      "label": "30 mg 200 CAPSULE(S)",
+      "price": 193.99
+    },
+    {
+      "label": "60 mg 30 TABLET(S)",
+      "price": 54.99
+    },
+    {
+      "label": "60 mg 50 TABLET(S)",
+      "price": 83.99
+    },
+    {
+      "label": "60 mg 90 TABLET(S) + 10 FREE!",
+      "price": 157.99
+    },
+    {
+      "label": "60 mg 180 TABLET(S) + 20 FREE!",
+      "price": 293.99
+    }
+  ],
+  "1214": [
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 125 mg 30 Tablets",
+      "price": 5.0
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 125 mg 60 Tablets",
+      "price": 9.0
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 125 mg 90 Tablets",
+      "price": 12.8
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 250 mg 30 Tablets",
+      "price": 9.0
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 250 mg 60 Tablets",
+      "price": 18.0
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 250 mg 90 Tablets",
+      "price": 27.0
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 500 mg 30 Tablets",
+      "price": 13.5
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 500 mg 60 Tablets",
+      "price": 27.0
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 500 mg 90 Tablets",
+      "price": 40.5
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 750 mg 30 Tablets",
+      "price": 16.0
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 750 mg 60 Tablets",
+      "price": 31.5
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 750 mg 90 Tablets",
+      "price": 47.0
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 1000 mg 30 Tablets",
+      "price": 18.0
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 1000 mg 60 Tablets",
+      "price": 35.0
+    },
+    {
+      "label": "Depakote ER (Divalproex sodium ER) 1000 mg 90 Tablets",
+      "price": 52.0
+    }
+  ],
+  "1191": [
+    {
+      "label": "25mg Generic 100 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "50mg Generic 100 tablets",
+      "price": 25.0
+    },
+    {
+      "label": "100mg Generic 100 tablets",
+      "price": 30.0
+    }
+  ],
+  "1551": [
+    {
+      "label": "Dilantin (Phenytoin) 50 mg 150 TABLET(S)",
+      "price": 7.0
+    },
+    {
+      "label": "Dilantin (Phenytoin) 100 mg 150 TABLET(S)",
+      "price": 7.5
+    }
+  ],
+  "860": [
+    {
+      "label": "150 mg 100 CAPSULE(S)",
+      "price": 83.99
+    },
+    {
+      "label": "150 mg 200 CAPSULE(S)",
+      "price": 157.99
+    },
+    {
+      "label": "37.5 mg 30 CAPSULE(S)",
+      "price": 10.0
+    },
+    {
+      "label": "37.5 mg 50 CAPSULE(S)",
+      "price": 50.0
+    },
+    {
+      "label": "75 mg 30 CAPSULE(S)",
+      "price": 15.0
+    },
+    {
+      "label": "75 mg 50 CAPSULE(S)",
+      "price": 25.0
+    },
+    {
+      "label": "SR 75 mg 30 CAPSULE(S)",
+      "price": 18.0
+    },
+    {
+      "label": "SR 75 mg 50 CAPSULE(S)",
+      "price": 30.0
+    },
+    {
+      "label": "SR 150 mg 30 CAPSULE(S)",
+      "price": 26.0
+    },
+    {
+      "label": "SR 150 mg 50 CAPSULE(S)",
+      "price": 45.0
+    }
+  ],
+  "865": [
+    {
+      "label": "50 mg 50 TABLET(S)",
+      "price": 20.99
+    },
+    {
+      "label": "50 mg 90 TABLET(S) + 10 FREE!",
+      "price": 36.99
+    },
+    {
+      "label": "50 mg 180 TABLET(S) + 20 FREE!",
+      "price": 66.99
+    },
+    {
+      "label": "25 mg 100 TABLET(S)",
+      "price": 22.99
+    },
+    {
+      "label": "25 mg 200 TABLET(S)",
+      "price": 35.99
+    }
+  ],
+  "1194": [
+    {
+      "label": "5mg Generic 90 tablets",
+      "price": 22.0
+    },
+    {
+      "label": "5mg Generic 180 tablets",
+      "price": 40.0
+    }
+  ],
+  "1514": [
+    {
+      "label": "300 mg generic 90 pills",
+      "price": 27.0
+    },
+    {
+      "label": "300 mg generic 180 pills",
+      "price": 50.0
+    },
+    {
+      "label": "400 mg SR generic 90 pills",
+      "price": 32.0
+    },
+    {
+      "label": "400 mg SR generic 90 pills",
+      "price": 60.0
+    }
+  ],
+  "2088": [
+    {
+      "label": "2MG x 30 Pills + 10 Pills Free",
+      "price": 50.0
+    },
+    {
+      "label": "3MG x 30 Pills + 10 Pills Free",
+      "price": 55.0
+    }
+  ],
+  "1115": [
+    {
+      "label": "40 mg Generic 50 capsules",
+      "price": 20.0
+    },
+    {
+      "label": "80 mg Generic 50 capsules",
+      "price": 35.0
+    }
+  ],
+  "897": [
+    {
+      "label": "Keppra (Levetiracetam) 250 Mg Generic 30TABLET(S)",
+      "price": 25.0
+    },
+    {
+      "label": "Keppra (Levetiracetam) 250 Mg Generic 50TABLET(S)",
+      "price": 40.0
+    },
+    {
+      "label": "Keppra (Levetiracetam) 250 Mg Generic 90TABLET(S)",
+      "price": 72.0
+    },
+    {
+      "label": "Keppra (Levetiracetam) 500 Mg Generic 30TABLET(S)",
+      "price": 40.0
+    },
+    {
+      "label": "Keppra (Levetiracetam) 500 Mg Generic 50TABLET(S)",
+      "price": 65.0
+    },
+    {
+      "label": "Keppra (Levetiracetam) 500 Mg Generic 90TABLET(S)",
+      "price": 115.0
+    },
+    {
+      "label": "Keppra (Levetiracetam) 750 Mg Generic 30TABLET(S)",
+      "price": 42.0
+    },
+    {
+      "label": "Keppra (Levetiracetam) 750 Mg Generic 50TABLET(S)",
+      "price": 70.0
+    },
+    {
+      "label": "Keppra (Levetiracetam) 750 Mg Generic 90TABLET(S)",
+      "price": 125.0
+    }
+  ],
+  "868": [
+    {
+      "label": "10 mg 30 TABLET(S)",
+      "price": 29.0
+    },
+    {
+      "label": "10 mg 60 TABLET(S)",
+      "price": 35.0
+    },
+    {
+      "label": "10 mg 90 TABLET(S)",
+      "price": 44.0
+    },
+    {
+      "label": "20 mg 30 TABLET(S)",
+      "price": 29.0
+    },
+    {
+      "label": "20 mg 60 TABLET(S)",
+      "price": 39.0
+    },
+    {
+      "label": "20 mg 90 TABLET(S)",
+      "price": 47.0
+    }
+  ],
+  "1460": [
+    {
+      "label": "100mg x 30 pills",
+      "price": 49.2
+    },
+    {
+      "label": "100mg x 60 pills",
+      "price": 71.0
+    },
+    {
+      "label": "100mg x 90 pills",
+      "price": 93.9
+    },
+    {
+      "label": "100mg x 120 pills",
+      "price": 116.0
+    },
+    {
+      "label": "100mg x 180 pills",
+      "price": 161.0
+    },
+    {
+      "label": "100mg x 270 pills",
+      "price": 228.0
+    },
+    {
+      "label": "100mg x 360 pills",
+      "price": 290.0
+    },
+    {
+      "label": "200mg x 30 pills",
+      "price": 52.8
+    },
+    {
+      "label": "200mg x 60 pills",
+      "price": 76.8
+    },
+    {
+      "label": "200mg x 90 pills",
+      "price": 100.8
+    },
+    {
+      "label": "200mg x 120 pills",
+      "price": 124.8
+    },
+    {
+      "label": "200mg x 180 pills",
+      "price": 172.8
+    },
+    {
+      "label": "200mg x 270 pills",
+      "price": 244.8
+    },
+    {
+      "label": "200mg x 360 pills",
+      "price": 310.0
+    }
+  ],
+  "1706": [
+    {
+      "label": "100 pills",
+      "price": 6.0
+    },
+    {
+      "label": "200 pills",
+      "price": 12.0
+    }
+  ],
+  "1965": [
+    {
+      "label": "Olana 2.5mg 100 Tablets",
+      "price": 34.0
+    },
+    {
+      "label": "Olana 2.5mg 200 Tablets",
+      "price": 67.0
+    },
+    {
+      "label": "Olana 2.5mg 300 Tablets",
+      "price": 100.0
+    }
+  ],
+  "885": [
+    {
+      "label": "12.5mg Generic 50 TABLET(S)",
+      "price": 32.0
+    },
+    {
+      "label": "Cr 12.5mg Generic 50 TABLET(S)",
+      "price": 40.0
+    },
+    {
+      "label": "Cr 25mg Generic 50 TABLET(S)",
+      "price": 58.0
+    },
+    {
+      "label": "Cr 37.5mg Generic 50 TABLET(S)",
+      "price": 72.0
+    },
+    {
+      "label": "20mg Generic 50 TABLET(S)",
+      "price": 46.0
+    },
+    {
+      "label": "25mg Generic 50 TABLET(S)",
+      "price": 61.0
+    },
+    {
+      "label": "30mg Generic 30 TABLET(S)",
+      "price": 45.0
+    },
+    {
+      "label": "30mg Generic 50 TABLET(S)",
+      "price": 80.0
+    }
+  ],
+  "857": [
+    {
+      "label": "10 mg 30 CAPSULE(S)",
+      "price": 24.0
+    },
+    {
+      "label": "10 mg 60 CAPSULE(S)",
+      "price": 33.0
+    },
+    {
+      "label": "10 mg 90 CAPSULE(S)",
+      "price": 37.0
+    },
+    {
+      "label": "20 mg 30 CAPSULE(S)",
+      "price": 26.0
+    },
+    {
+      "label": "20 mg 60 CAPSULE(S)",
+      "price": 35.0
+    },
+    {
+      "label": "20 mg 90 CAPSULE(S)",
+      "price": 39.0
+    }
+  ],
+  "1265": [
+    {
+      "label": "Remeron (Mirtazapine) 7.5 mg generic 30 tablets",
+      "price": 8.0
+    },
+    {
+      "label": "Remeron (Mirtazapine) 7.5 mg generic 50 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "Remeron (Mirtazapine) 15 mg generic 30 tablets",
+      "price": 12.0
+    },
+    {
+      "label": "Remeron (Mirtazapine) 15 mg generic 50 tablets",
+      "price": 20.0
+    },
+    {
+      "label": "Remeron (Mirtazapine) 30 mg generic 30 tablets",
+      "price": 24.0
+    },
+    {
+      "label": "Remeron (Mirtazapine) 30 mg generic 50 tablets",
+      "price": 30.0
+    }
+  ],
+  "1425": [
+    {
+      "label": "RISPERDAL (RISPERIDONE) 1MG GENERIC 30 pills",
+      "price": 28.0
+    },
+    {
+      "label": "RISPERDAL (RISPERIDONE) 1MG GENERIC 50 pills",
+      "price": 45.0
+    },
+    {
+      "label": "RISPERDAL (RISPERIDONE) 2MG GENERIC 30 pills",
+      "price": 45.0
+    },
+    {
+      "label": "RISPERDAL (RISPERIDONE) 2MG GENERIC 50 pills",
+      "price": 75.0
+    },
+    {
+      "label": "RISPERDAL (RISPERIDONE) 4MG GENERIC 30 pills",
+      "price": 69.0
+    },
+    {
+      "label": "RISPERDAL (RISPERIDONE) 4MG GENERIC 50 pills",
+      "price": 115.0
+    }
+  ],
+  "1491": [
+    {
+      "label": "25 mg Generic 50 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "25 mg Generic 90 tablets",
+      "price": 18.0
+    },
+    {
+      "label": "75 mg Generic 50 tablets",
+      "price": 16.0
+    },
+    {
+      "label": "75 mg Generic 90 tablets",
+      "price": 27.0
+    },
+    {
+      "label": "10 mg Generic 50 tablets",
+      "price": 8.0
+    },
+    {
+      "label": "10 mg Generic 90 tablets",
+      "price": 14.0
+    }
+  ],
+  "864": [
+    {
+      "label": "12.5 mg 60 TABLET(S)",
+      "price": 54.0
+    },
+    {
+      "label": "12.5 mg 120 TABLET(S)",
+      "price": 99.99
+    }
+  ],
+  "1451": [
+    {
+      "label": "Strattera (Atomoxetine HCL) 10 mg Generic 50 tablets",
+      "price": 25.0
+    },
+    {
+      "label": "Strattera (Atomoxetine HCL) 10 mg Generic 90 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "Strattera (Atomoxetine HCL) 18 mg Generic 50 tablets",
+      "price": 30.0
+    },
+    {
+      "label": "Strattera (Atomoxetine HCL) 18 mg Generic 90 tablets",
+      "price": 54.0
+    },
+    {
+      "label": "Strattera (Atomoxetine HCL) 25 mg Generic 50 tablets",
+      "price": 40.0
+    },
+    {
+      "label": "Strattera (Atomoxetine HCL) 25 mg Generic 90 tablets",
+      "price": 72.0
+    },
+    {
+      "label": "Strattera (Atomoxetine HCL) 40 mg Generic 50 tablets",
+      "price": 50.0
+    },
+    {
+      "label": "Strattera (Atomoxetine HCL) 40 mg Generic 90 tablets",
+      "price": 90.0
+    },
+    {
+      "label": "Strattera (Atomoxetine HCL) 60 mg Generic 50 tablets",
+      "price": 80.0
+    },
+    {
+      "label": "Strattera (Atomoxetine HCL) 60 mg Generic 90 tablets",
+      "price": 148.0
+    }
+  ],
+  "942": [
+    {
+      "label": "TEGRETOL (CARBAMAZEPINE) 100MG GENERIC 100 tabs",
+      "price": 22.0
+    },
+    {
+      "label": "TEGRETOL (CARBAMAZEPINE) 200MG GENERIC 100 tabs",
+      "price": 36.0
+    },
+    {
+      "label": "TEGRETOL (CARBAMAZEPINE) 400MG GENERIC 100 tabs",
+      "price": 40.0
+    }
+  ],
+  "939": [
+    {
+      "label": "25 mg Generic 30 TABLET(S)",
+      "price": 12.0
+    },
+    {
+      "label": "25 mg Generic 50 TABLET(S)",
+      "price": 18.0
+    },
+    {
+      "label": "25 mg Generic 90 TABLET(S)",
+      "price": 34.0
+    },
+    {
+      "label": "75 mg Generic 30 TABLET(S)",
+      "price": 30.0
+    },
+    {
+      "label": "75 mg Generic 50 TABLET(S)",
+      "price": 50.0
+    },
+    {
+      "label": "75 mg Generic 90 TABLET(S)",
+      "price": 85.0
+    }
+  ],
+  "951": [
+    {
+      "label": "25 mg Generic 30 TABLETS",
+      "price": 12.0
+    },
+    {
+      "label": "25 mg Generic 50 TABLETS",
+      "price": 20.0
+    },
+    {
+      "label": "25 mg Generic 90 TABLETS",
+      "price": 35.0
+    },
+    {
+      "label": "50 mg Generic 30 TABLETS",
+      "price": 18.0
+    },
+    {
+      "label": "50 mg Generic 50 TABLETS",
+      "price": 32.0
+    },
+    {
+      "label": "50 mg Generic 90 TABLETS",
+      "price": 54.0
+    },
+    {
+      "label": "100 mg Generic 30 TABLETS",
+      "price": 27.0
+    },
+    {
+      "label": "100 mg Generic 50 TABLETS",
+      "price": 35.0
+    },
+    {
+      "label": "100 mg Generic 90 TABLETS",
+      "price": 60.0
+    }
+  ],
+  "2089": [
+    {
+      "label": "7.5MG x 30 Pills + 10 Pills Free",
+      "price": 75.0
+    },
+    {
+      "label": "10MG x 30 Pills + 10 Pills Free",
+      "price": 77.0
+    }
+  ],
+  "917": [
+    {
+      "label": "100 mcg 100 Dose 100 DOSE 1 INHALER",
+      "price": 25.0
+    },
+    {
+      "label": "100 mcg 100 Dose 100 DOSE 2 INHALER",
+      "price": 45.0
+    }
+  ],
+  "1303": [
+    {
+      "label": "Beclomethasone 50mcg 2 INHALER",
+      "price": 20.0
+    },
+    {
+      "label": "Beclomethasone 100mcg 2 INHALER",
+      "price": 35.0
+    },
+    {
+      "label": "Beclomethasone 200mcg 2 INHALER",
+      "price": 65.0
+    },
+    {
+      "label": "Beclomethasone 250mcg 2 INHALER",
+      "price": 68.0
+    }
+  ],
+  "930": [
+    {
+      "label": "(salmeterol & Fluticasne propionate) 60 Dosage 100 mcg/50 mcg",
+      "price": 35.0
+    },
+    {
+      "label": "(salmeterol & Fluticasne propionate) 60 Dosage 250 mcg/50 mcg",
+      "price": 40.0
+    }
+  ],
+  "953": [
+    {
+      "label": "4mg Generic 30 Tabs",
+      "price": 15.0
+    },
+    {
+      "label": "4mg Generic 60 Tabs",
+      "price": 29.5
+    },
+    {
+      "label": "4mg Generic 90 Tabs",
+      "price": 44.0
+    },
+    {
+      "label": "10mg Generic 30 Tabs",
+      "price": 16.5
+    },
+    {
+      "label": "10mg Generic 60 Tabs",
+      "price": 33.0
+    },
+    {
+      "label": "10mg Generic 90 Tabs",
+      "price": 49.5
+    }
+  ],
+  "937": [
+    {
+      "label": "& Handihaler 18mcg Generic 30 CAPSULES",
+      "price": 40.0
+    },
+    {
+      "label": "& Handihaler 18mcg Generic 60 CAPSULES",
+      "price": 80.0
+    }
+  ],
+  "915": [
+    {
+      "label": "25 mg 50 TABLET(S)",
+      "price": 10.0
+    },
+    {
+      "label": "25 mg 100 TABLET(S)",
+      "price": 18.5
+    },
+    {
+      "label": "50 mg 50 TABLET(S)",
+      "price": 10.0
+    },
+    {
+      "label": "50 mg 100 TABLET(S)",
+      "price": 18.5
+    },
+    {
+      "label": "100 mg 50 TABLET(S)",
+      "price": 20.0
+    },
+    {
+      "label": "100 mg 100 TABLET(S)",
+      "price": 36.0
+    },
+    {
+      "label": "ER 25 mg 50 TABLET(S)",
+      "price": 10.0
+    },
+    {
+      "label": "ER 25 mg 100 TABLET(S)",
+      "price": 22.0
+    },
+    {
+      "label": "ER 50 mg 50 TABLET(S)",
+      "price": 15.0
+    },
+    {
+      "label": "ER 50 mg 100 TABLET(S)",
+      "price": 28.0
+    },
+    {
+      "label": "ER 100 mg 50 TABLET(S)",
+      "price": 30.0
+    },
+    {
+      "label": "ER 100 mg 100 TABLET(S)",
+      "price": 55.0
+    },
+    {
+      "label": "SR 25 mg 50 TABLET(S)",
+      "price": 15.0
+    },
+    {
+      "label": "SR 25 mg 100 TABLET(S)",
+      "price": 28.0
+    },
+    {
+      "label": "SR 50 mg 50 TABLET(S)",
+      "price": 18.0
+    },
+    {
+      "label": "SR 50 mg 100 TABLET(S)",
+      "price": 35.0
+    },
+    {
+      "label": "SR 100 mg 50 TABLET(S)",
+      "price": 22.0
+    },
+    {
+      "label": "SR 100 mg 100 TABLET(S)",
+      "price": 43.0
+    },
+    {
+      "label": "Succinate 25 mg 50 TABLET(S)",
+      "price": 11.0
+    },
+    {
+      "label": "Succinate 25 mg 100 TABLET(S)",
+      "price": 18.0
+    },
+    {
+      "label": "Succinate 50 mg 50 TABLET(S)",
+      "price": 14.0
+    },
+    {
+      "label": "Succinate 50 mg 100 TABLET(S)",
+      "price": 25.0
+    },
+    {
+      "label": "Succinate 100 mg 100 TABLET(S)",
+      "price": 32.0
+    },
+    {
+      "label": "Succinate 100 mg 50 TABLET(S)",
+      "price": 16.0
+    }
+  ],
+  "2095": [
+    {
+      "label": "BOLDABOL INJ (Boldenone Undecylenate) 250MG 1 ML 10 AMPULES",
+      "price": 33.0
+    },
+    {
+      "label": "BOLDABOL INJ (Boldenone Undecylenate) 250MG 10 ML 1 VIAL",
+      "price": 30.0
+    }
+  ],
+  "2102": [
+    {
+      "label": "DECABOL INJ (Nandrolane Decanoate) 200 Mg 1 ML 10 AMPULES",
+      "price": 20.0
+    },
+    {
+      "label": "DECABOL INJ (Nandrolane Decanoate) 250MG 1 ML 10 AMPULES",
+      "price": 25.0
+    },
+    {
+      "label": "DECABOL INJ (Nandrolane Decanoate) 250MG 1 ML 1 VIAL",
+      "price": 25.0
+    }
+  ],
+  "2106": [
+    {
+      "label": "NANDROLIN INJ 100MG (Nandrolone) 1 ML 10 AMPULES",
+      "price": 30.0
+    },
+    {
+      "label": "NANDROLIN INJ 100MG (Nandrolone) 10 ML 1 AMPULES",
+      "price": 28.0
+    }
+  ],
+  "2114": [
+    {
+      "label": "TEST-E INJ 250MG (Testosterone Enanthate) 1 ML 10 AMPULES",
+      "price": 25.0
+    },
+    {
+      "label": "TEST-E INJ 250MG (Testosterone Enanthate) 10 ML 1 VIAL",
+      "price": 30.0
+    }
+  ],
+  "2118": [
+    {
+      "label": "TEST-PROP INJ 100 MG (Testosterone Propionate) 10 ML 1 VIAL",
+      "price": 30.0
+    },
+    {
+      "label": "TEST-PROP INJ 100 MG (Testosterone Propionate) 1 ML 10 AMPULES",
+      "price": 25.0
+    }
+  ],
+  "2121": [
+    {
+      "label": "TRENABOL INJ 100MG (Trebolone Acetate) 10 ML 1 VIAL",
+      "price": 35.0
+    },
+    {
+      "label": "TRENABOL INJ 100MG (Trebolone Acetate) 1 ML 10 AMPULES",
+      "price": 37.0
+    }
+  ],
+  "2124": [
+    {
+      "label": "TRENBOLON INJ 200MG (Trebolone Enanthane) 10 ML 1 VIAL",
+      "price": 45.0
+    },
+    {
+      "label": "TRENBOLON INJ 200MG (Trebolone Enanthane) 1 ML 10 AMPULES",
+      "price": 47.0
+    }
+  ],
+  "1137": [
+    {
+      "label": "Adalat (Nifedipine) 5 mg Generic 50 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "Adalat (Nifedipine) 10 mg Generic 50 tablets",
+      "price": 18.0
+    },
+    {
+      "label": "Adalat SR (Nifedipine) 10 mg Generic 50 tablets",
+      "price": 20.0
+    },
+    {
+      "label": "Adalat SR (Nifedipine) 20 mg Generic 50 tablets",
+      "price": 32.0
+    },
+    {
+      "label": "Adalat RETARD (Nifedipine) 10 mg Generic 50 tablets",
+      "price": 22.0
+    },
+    {
+      "label": "Adalat RETARD (Nifedipine) 20 mg Generic 50 tablets",
+      "price": 38.0
+    }
+  ],
+  "1066": [
+    {
+      "label": "6mg Generic 1ml -1 Injectable",
+      "price": 22.0
+    },
+    {
+      "label": "6mg Generic 1ml - 2 Injectable",
+      "price": 44.0
+    }
+  ],
+  "1154": [
+    {
+      "label": "2.5 mg Generic 50 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "2.5 mg Generic 90 tablets",
+      "price": 18.0
+    },
+    {
+      "label": "5 mg Generic 50 tablets",
+      "price": 20.0
+    },
+    {
+      "label": "5 mg Generic 90 tablets",
+      "price": 36.0
+    },
+    {
+      "label": "10 mg Generic 50 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "10 mg Generic 90 tablets",
+      "price": 81.0
+    }
+  ],
+  "1353": [
+    {
+      "label": "Avalide (Irbessartan) 150 mg Generic 30 tablets",
+      "price": 12.0
+    },
+    {
+      "label": "Avalide (Irbessartan) 150 mg Generic 50 tablets",
+      "price": 20.0
+    },
+    {
+      "label": "Avalide (Irbessartan) 300 mg Generic 30 tablets",
+      "price": 21.0
+    },
+    {
+      "label": "Avalide (Irbessartan) 300 mg Generic 50 tablets",
+      "price": 35.0
+    },
+    {
+      "label": "Avalide H(Irbessartan + HCTZ) 150 mg + 12.5 mg Generic 30 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "Avalide H(Irbessartan + HCTZ) 150 mg + 12.5 mg Generic 50 tablets",
+      "price": 25.0
+    }
+  ],
+  "891": [
+    {
+      "label": "10mg Generic 30 TABLET(S)",
+      "price": 15.0
+    },
+    {
+      "label": "10mg Generic 50 TABLET(S)",
+      "price": 24.0
+    },
+    {
+      "label": "40mg Generic 30 TABLET(S)",
+      "price": 25.0
+    },
+    {
+      "label": "40mg Generic 50 TABLET(S)",
+      "price": 40.0
+    },
+    {
+      "label": "Hct 20/12.5mg Generic 30 TABLET(S)",
+      "price": 30.0
+    },
+    {
+      "label": "Hct 20/12.5mg Generic 50 TABLET(S)",
+      "price": 55.0
+    },
+    {
+      "label": "Hct 40/12.5mg Generic 30 TABLET(S)",
+      "price": 35.0
+    },
+    {
+      "label": "Hct 40/12.5mg Generic 30 TABLET(S)",
+      "price": 60.0
+    }
+  ],
+  "1735": [
+    {
+      "label": "Generic 90 mg 42 Tablets",
+      "price": 30.8
+    },
+    {
+      "label": "Generic 90 mg 84 Tablets",
+      "price": 55.0
+    },
+    {
+      "label": "Generic 90 mg 168 Tablets",
+      "price": 101.8
+    }
+  ],
+  "958": [
+    {
+      "label": "(Vasoxen) 2.5mg Generic 50 Tabs",
+      "price": 21.0
+    },
+    {
+      "label": "(Vasoxen) 2.5mg Generic 100 Tabs",
+      "price": 40.0
+    },
+    {
+      "label": "(Vasoxen) 10mg Generic 50 Tabs",
+      "price": 91.0
+    },
+    {
+      "label": "(Vasoxen) 10mg Generic 100 Tabs",
+      "price": 175.0
+    }
+  ],
+  "1523": [
+    {
+      "label": "40 mg generic 90 tablets",
+      "price": 9.0
+    },
+    {
+      "label": "40 mg generic 180 tablets",
+      "price": 16.0
+    },
+    {
+      "label": "80 mg generic 90 tablets",
+      "price": 16.0
+    },
+    {
+      "label": "80 mg generic 180 tablets",
+      "price": 30.0
+    },
+    {
+      "label": "SR 120 mg generic 90 tablets",
+      "price": 18.0
+    },
+    {
+      "label": "SR 120 mg generic 180 tablets",
+      "price": 35.0
+    },
+    {
+      "label": "SR 240 mg generic 90 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "SR 240 mg generic 180 tablets",
+      "price": 87.0
+    }
+  ],
+  "948": [
+    {
+      "label": "CARDIZEM (DILTIAZEM) 30MG GENERIC 100 tabs",
+      "price": 18.0
+    },
+    {
+      "label": "CARDIZEM (DILTIAZEM) CD 120MG GENERIC 30 tabs",
+      "price": 20.0
+    },
+    {
+      "label": "CARDIZEM (DILTIAZEM) CD 120MG GENERIC 50 tabs",
+      "price": 35.0
+    },
+    {
+      "label": "CARDIZEM (DILTIAZEM) SR 240 MG GENERIC 50 tabs",
+      "price": 45.0
+    }
+  ],
+  "1109": [
+    {
+      "label": "6.5 mg Generic 30 tablets",
+      "price": 3.0
+    },
+    {
+      "label": "6.5 mg Generic 90 tablets",
+      "price": 9.5
+    },
+    {
+      "label": "12.5 mg Generic 30 tablets",
+      "price": 5.5
+    },
+    {
+      "label": "12.5 mg Generic 90 tablets",
+      "price": 16.5
+    },
+    {
+      "label": "25 mg Generic 30 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "25 mg Generic 90 tablets",
+      "price": 30.0
+    }
+  ],
+  "933": [
+    {
+      "label": "1 mg Generic 50 TABLET(S)",
+      "price": 2.1
+    },
+    {
+      "label": "2 mg Generic 50 TABLET(S)",
+      "price": 4.2
+    },
+    {
+      "label": "5 mg Generic 50 TABLET(S)",
+      "price": 10.1
+    }
+  ],
+  "1791": [
+    {
+      "label": "generic 25 mg 50 Tab",
+      "price": 5.0
+    },
+    {
+      "label": "generic 25 mg 100 Tab",
+      "price": 9.0
+    },
+    {
+      "label": "generic 50 mg 50 Tab",
+      "price": 12.0
+    },
+    {
+      "label": "generic 50 mg 100 Tab",
+      "price": 23.0
+    },
+    {
+      "label": "generic 100 mg 50 Tab",
+      "price": 14.0
+    },
+    {
+      "label": "generic 100 mg 100 Tab",
+      "price": 28.0
+    },
+    {
+      "label": "Cozaar (Losartan + hydrochlorothiazide) generic 25 mg + 12.5 mg - 50 Tab",
+      "price": 13.0
+    },
+    {
+      "label": "Cozaar (Losartan + hydrochlorothiazide) generic 25 mg + 12.5 mg - 100 Tab",
+      "price": 26.0
+    },
+    {
+      "label": "Cozaar (Losartan + hydrochlorothiazide) generic 50 mg + 12.5 mg - 50 Tab",
+      "price": 25.0
+    },
+    {
+      "label": "Cozaar (Losartan + hydrochlorothiazide) generic 50 mg + 12.5 mg - 100 Tab",
+      "price": 50.0
+    },
+    {
+      "label": "Cozaar (Losartan + Amlodipine) generic 25 mg + 5 mg - 50 Tab",
+      "price": 10.0
+    },
+    {
+      "label": "Cozaar (Losartan + Amlodipine) generic 25 mg + 5 mg - 100 Tab",
+      "price": 19.0
+    },
+    {
+      "label": "Cozaar (Losartan + Amlodipine) generic 50 mg + 5 mg - 50 Tab",
+      "price": 14.0
+    },
+    {
+      "label": "Cozaar (Losartan + Amlodipine) generic 50 mg + 5 mg - 100 Tab",
+      "price": 27.0
+    }
+  ],
+  "1399": [
+    {
+      "label": "5mg Generic 30 tablets",
+      "price": 7.0
+    },
+    {
+      "label": "5mg Generic 60 tablets",
+      "price": 14.0
+    },
+    {
+      "label": "10mg Generic 60 tablets",
+      "price": 20.0
+    },
+    {
+      "label": "10mg Generic 30 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "20mg Generic 30 tablets",
+      "price": 10.5
+    },
+    {
+      "label": "20mg Generic 60 tablets",
+      "price": 21.0
+    },
+    {
+      "label": "40mg Generic 30 tablets",
+      "price": 20.0
+    },
+    {
+      "label": "40mg Generic 60 tablets",
+      "price": 40.0
+    }
+  ],
+  "1954": [
+    {
+      "label": "Haloperidol 5mg 100 Tablet/s",
+      "price": 72.0
+    },
+    {
+      "label": "Haloperidol 5mg 200 Tablet/s",
+      "price": 140.0
+    },
+    {
+      "label": "Haloperidol 5mg 300 Tablet/s",
+      "price": 205.0
+    }
+  ],
+  "1884": [
+    {
+      "label": "Lonopin 40 Mg 1 Injection",
+      "price": 30.0
+    },
+    {
+      "label": "Lonopin 40 Mg 3 Injection",
+      "price": 89.0
+    },
+    {
+      "label": "Lonopin 40 Mg 5 Injection",
+      "price": 146.0
+    }
+  ],
+  "1336": [
+    {
+      "label": "20mg Generic 90 tablets",
+      "price": 20.0
+    },
+    {
+      "label": "20mg Generic 180 tablets",
+      "price": 38.0
+    },
+    {
+      "label": "40mg Generic 90 tablets",
+      "price": 38.0
+    },
+    {
+      "label": "40mg Generic 180 tablets",
+      "price": 72.0
+    },
+    {
+      "label": "80mg Generic 90 tablets",
+      "price": 65.0
+    },
+    {
+      "label": "80mg Generic 180 tablets",
+      "price": 120.0
+    },
+    {
+      "label": "Micardis H (Telmisartan + HTCZ) 40mg + 12.5 mg Generic 90 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "Micardis H (Telmisartan + HTCZ) 40mg + 12.5 mg Generic 180 tablets",
+      "price": 85.0
+    },
+    {
+      "label": "Micardis+Ramipril (Telmisartan + Ramipril) 40mg + 5 mg Generic 90 tablets",
+      "price": 45.0
+    }
+  ],
+  "935": [
+    {
+      "label": "75 mg Generic 30 TABLET(S)",
+      "price": 24.0
+    },
+    {
+      "label": "75 mg Generic 60 TABLET(S)",
+      "price": 37.0
+    },
+    {
+      "label": "75 mg Generic 90 TABLET(S)",
+      "price": 45.0
+    }
+  ],
+  "1235": [
+    {
+      "label": "10 mg Generic 50 tablets",
+      "price": 35.0
+    },
+    {
+      "label": "20 mg Generic 50 tablets",
+      "price": 62.0
+    }
+  ],
+  "1078": [
+    {
+      "label": "12.5 mg Generic 28 TEBLET(S)",
+      "price": 1.75
+    },
+    {
+      "label": "12.5 mg Generic 84 TEBLET(S)",
+      "price": 5.1
+    },
+    {
+      "label": "25 mg Generic 28 TEBLET(S)",
+      "price": 1.8
+    },
+    {
+      "label": "25 mg Generic 84 TEBLET(S)",
+      "price": 5.4
+    },
+    {
+      "label": "50 mg Generic 28 TEBLET(S)",
+      "price": 2.6
+    },
+    {
+      "label": "50 mg Generic 84 TEBLET(S)",
+      "price": 7.8
+    },
+    {
+      "label": "100 mg Generic 28 TEBLET(S)",
+      "price": 5.7
+    },
+    {
+      "label": "100 mg Generic 84 TEBLET(S)",
+      "price": 17.2
+    }
+  ],
+  "1627": [
+    {
+      "label": "Xarelto (Rivaroxaban) 10 mg",
+      "price": 18.0
+    }
+  ],
+  "1252": [
+    {
+      "label": "5 mg Generic 30 tablets",
+      "price": 9.0
+    },
+    {
+      "label": "5 mg Generic 50 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "10 mg Generic 30 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "10 mg Generic 50 tablets",
+      "price": 25.0
+    },
+    {
+      "label": "20 mg Generic 30 tablets",
+      "price": 30.0
+    },
+    {
+      "label": "20 mg Generic 50 tablets",
+      "price": 50.0
+    }
+  ],
+  "1081": [
+    {
+      "label": "10 mg 90 TABLET(S) + 10 FREE!",
+      "price": 94.99
+    },
+    {
+      "label": "10 mg 180 TABLET(S) + 20 FREE!",
+      "price": 183.99
+    }
+  ],
+  "1080": [
+    {
+      "label": "Atorvastatin 10 mg 90 TABLET(S) + 10 FREE!",
+      "price": 59.99
+    },
+    {
+      "label": "Atorvastatin 10 mg 30 TABLET(S)",
+      "price": 25.99
+    },
+    {
+      "label": "Atorvastatin 10 mg 50 TABLET(S)",
+      "price": 34.99
+    },
+    {
+      "label": "Atorvastatin 10 mg 180 TABLET(S) + 20 FREE!",
+      "price": 104.99
+    },
+    {
+      "label": "Atorvastatin 20 mg 90 TABLET(S) + 10 FREE!",
+      "price": 100.99
+    },
+    {
+      "label": "Atorvastatin 20 mg 30 TABLET(S)",
+      "price": 38.99
+    },
+    {
+      "label": "Atorvastatin 20 mg 50 TABLET(S)",
+      "price": 55.99
+    },
+    {
+      "label": "Atorvastatin 20 mg 180 TABLET(S) + 20 FREE!",
+      "price": 190.99
+    }
+  ],
+  "1120": [
+    {
+      "label": "15 mg Generic 30 tablets",
+      "price": 6.0
+    },
+    {
+      "label": "15 mg Generic 50 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "30 mg Generic 30 tablets",
+      "price": 9.0
+    },
+    {
+      "label": "30 mg Generic 50 tablets",
+      "price": 15.0
+    }
+  ],
+  "1085": [
+    {
+      "label": "Glimepiride 4 mg 30 TABLET(S)",
+      "price": 27.99
+    },
+    {
+      "label": "Glimepiride 4 mg 50 TABLET(S)",
+      "price": 39.99
+    },
+    {
+      "label": "Glimepiride 4 mg 90 TABLET(S) + 10 FREE!",
+      "price": 73.99
+    },
+    {
+      "label": "Glimepiride 4 mg 180 TABLET(S) + 20 FREE!",
+      "price": 139.99
+    },
+    {
+      "label": "Glimepiride 4 mg 270 TABLET(S) + 30 FREE!",
+      "price": 198.99
+    }
+  ],
+  "1972": [
+    {
+      "label": "Depasmart 5mg 30 Tablet",
+      "price": 46.0
+    },
+    {
+      "label": "Depasmart 5mg 60 Tablet",
+      "price": 86.0
+    },
+    {
+      "label": "Depasmart 5mg 90 Tablet",
+      "price": 115.0
+    },
+    {
+      "label": "Depasmart 10mg 30 Tablet",
+      "price": 51.5
+    },
+    {
+      "label": "Depasmart 10mg 60 Tablet",
+      "price": 97.5
+    },
+    {
+      "label": "Depasmart 10mg 90 Tablet",
+      "price": 126.5
+    }
+  ],
+  "1084": [
+    {
+      "label": "Glipizide 5 mg/500 mg 50 TABLET(S)",
+      "price": 19.99
+    },
+    {
+      "label": "Glipizide 5 mg/500 mg 90 TABLET(S) + 10 FREE!",
+      "price": 31.99
+    },
+    {
+      "label": "Glipizide 5 mg/500 mg 180 TABLET(S) + 20 FREE!",
+      "price": 51.99
+    },
+    {
+      "label": "Glipizide 80 mg 90 TABLET(S) + 10 FREE!",
+      "price": 38.99
+    },
+    {
+      "label": "Glipizide 80 mg 180 TABLET(S) + 20 FREE!",
+      "price": 69.99
+    }
+  ],
+  "1086": [
+    {
+      "label": "5 mg 30 TABLET(S)",
+      "price": 14.99
+    },
+    {
+      "label": "5 mg 50 TABLET(S)",
+      "price": 20.99
+    },
+    {
+      "label": "5 mg 90 TABLET(S) + 10 FREE!",
+      "price": 35.99
+    },
+    {
+      "label": "5 mg 180 TABLET(S) + 20 FREE!",
+      "price": 55.99
+    }
+  ],
+  "1986": [
+    {
+      "label": "Mix 25 100 IU/ml Cartridge",
+      "price": 18.25
+    },
+    {
+      "label": "Mix 50 100 IU/ml Cartridge",
+      "price": 18.75
+    },
+    {
+      "label": "100 IU/ml Kwikpen",
+      "price": 22.75
+    },
+    {
+      "label": "200 IU/ml Kwikpen",
+      "price": 34.0
+    },
+    {
+      "label": "100 IU/ml Solution for Injection",
+      "price": 20.0
+    }
+  ],
+  "1494": [
+    {
+      "label": "3MLX5",
+      "price": 14.0
+    },
+    {
+      "label": "3MLX10",
+      "price": 26.0
+    }
+  ],
+  "1529": [
+    {
+      "label": "Janumet ( Sitagliptin / Metformin ) 50/1000 = 10 Tablets",
+      "price": 25.0
+    },
+    {
+      "label": "Janumet ( Sitagliptin / Metformin ) 50/1000 = 30 Tablets",
+      "price": 70.0
+    },
+    {
+      "label": "Janumet ( Sitagliptin / Metformin ) 50/1000 = 90 Tablets",
+      "price": 210.0
+    },
+    {
+      "label": "Janumet ( Sitagliptin / Metformin ) 100/1000 = 10 Tablets",
+      "price": 30.0
+    },
+    {
+      "label": "Janumet ( Sitagliptin / Metformin ) 100/1000 = 30 Tablets",
+      "price": 85.0
+    },
+    {
+      "label": "Janumet ( Sitagliptin / Metformin ) 100/1000 = 90 Tablets",
+      "price": 250.0
+    }
+  ],
+  "1172": [
+    {
+      "label": "25mg Generic 21 tablets",
+      "price": 39.0
+    },
+    {
+      "label": "100mg Generic 21 tablets",
+      "price": 52.0
+    }
+  ],
+  "1082": [
+    {
+      "label": "500 mg 30 TABLET(S)",
+      "price": 11.3
+    },
+    {
+      "label": "500 mg 100 TABLET(S)",
+      "price": 12.5
+    },
+    {
+      "label": "850 mg 30 TABLET(S)",
+      "price": 12.8
+    },
+    {
+      "label": "850 mg 100 TABLET(S)",
+      "price": 25.2
+    },
+    {
+      "label": "1000 mg 30 TABLET(S)",
+      "price": 16.3
+    },
+    {
+      "label": "1000 mg 100 TABLET(S)",
+      "price": 22.0
+    },
+    {
+      "label": "SR 500 mg 30 TABLET(S)",
+      "price": 12.0
+    },
+    {
+      "label": "SR 500 mg 100 TABLET(S)",
+      "price": 14.0
+    },
+    {
+      "label": "SR 1000 mg 30 TABLET(S)",
+      "price": 17.0
+    }
+  ],
+  "2075": [
+    {
+      "label": "2.5 MG KwikPen",
+      "price": 300.0
+    },
+    {
+      "label": "5 MG KwikPen",
+      "price": 350.0
+    },
+    {
+      "label": "7.5 MG KwikPen",
+      "price": 400.0
+    },
+    {
+      "label": "10 MG KwikPen",
+      "price": 410.0
+    },
+    {
+      "label": "12.5 MG KwikPen",
+      "price": 450.0
+    },
+    {
+      "label": "15 MG KwikPen",
+      "price": 475.0
+    }
+  ],
+  "1226": [
+    {
+      "label": "25 mg Generic 90 tablets",
+      "price": 30.0
+    },
+    {
+      "label": "25 mg Generic 180 tablets",
+      "price": 55.0
+    },
+    {
+      "label": "50 mg Generic 90 tablets",
+      "price": 30.6
+    },
+    {
+      "label": "50 mg Generic 180 tablets",
+      "price": 61.2
+    }
+  ],
+  "2141": [
+    {
+      "label": "Rybelsus (Semaglutide Tablets) 3 MG 10 Pills",
+      "price": 100.0
+    },
+    {
+      "label": "Rybelsus (Semaglutide Tablets) 7 MG 10 Pills",
+      "price": 125.0
+    },
+    {
+      "label": "Rybelsus (Semaglutide Tablets) 14 MG 10 Pills",
+      "price": 135.0
+    }
+  ],
+  "2067": [
+    {
+      "label": "Semaglutide 0.25 Mg Injection",
+      "price": 400.0
+    },
+    {
+      "label": "Semaglutide 0.5 Mg Injection",
+      "price": 400.0
+    },
+    {
+      "label": "Semaglutide 1 Mg Injection",
+      "price": 400.0
+    },
+    {
+      "label": "Semaglutide 1.7 Mg Injection",
+      "price": 450.0
+    },
+    {
+      "label": "Semaglutide 2.4 Mg Injection",
+      "price": 450.0
+    }
+  ],
+  "1298": [
+    {
+      "label": "25 mg Generic 90 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "25 mg Generic 180 tablets",
+      "price": 18.0
+    },
+    {
+      "label": "100 mg Generic 90 tablets",
+      "price": 40.0
+    },
+    {
+      "label": "100 mg Generic 180 tablets",
+      "price": 75.0
+    }
+  ],
+  "1861": [
+    {
+      "label": "1 vial",
+      "price": 32.0
+    },
+    {
+      "label": "3 VIALS",
+      "price": 96.0
+    }
+  ],
+  "1543": [
+    {
+      "label": "1 vial",
+      "price": 18.0
+    },
+    {
+      "label": "3 VIALS",
+      "price": 54.0
+    }
+  ],
+  "1860": [
+    {
+      "label": "1 vial",
+      "price": 22.0
+    },
+    {
+      "label": "3 VIALS",
+      "price": 66.0
+    }
+  ],
+  "1917": [
+    {
+      "label": "1 vial",
+      "price": 26.0
+    },
+    {
+      "label": "3 VIALS",
+      "price": 78.0
+    }
+  ],
+  "1918": [
+    {
+      "label": "1 vial",
+      "price": 27.0
+    },
+    {
+      "label": "3 VIALS",
+      "price": 81.0
+    }
+  ],
+  "1087": [
+    {
+      "label": "Lasix (Furosemide) Generic 40 mg 30 TABLET(S)",
+      "price": 6.5
+    },
+    {
+      "label": "Lasix (Furosemide) Generic 40 mg 60 TABLET(S)",
+      "price": 10.0
+    },
+    {
+      "label": "Lasix (Furosemide) Generic 40 mg 90 TABLET(S)",
+      "price": 12.5
+    },
+    {
+      "label": "Lasix (Furosemide) Generic 40 mg 180 TABLET(S)",
+      "price": 44.99
+    },
+    {
+      "label": "Lasix (Furosemide) Generic 100 mg 30 TABLET(S)",
+      "price": 20.99
+    },
+    {
+      "label": "Lasix (Furosemide) Generic 100 mg 60 TABLET(S)",
+      "price": 34.99
+    },
+    {
+      "label": "Lasix (Furosemide) Generic 100 mg 90 TABLET(S)",
+      "price": 46.99
+    },
+    {
+      "label": "Lasix (Furosemide) Generic 100 mg 180 TABLET(S)",
+      "price": 86.99
+    }
+  ],
+  "1479": [
+    {
+      "label": "12.5 Mg Generic 50 Pills",
+      "price": 5.0
+    },
+    {
+      "label": "12.5 mg Generic 90 pills",
+      "price": 8.5
+    },
+    {
+      "label": "25 mg Generic 50 pills",
+      "price": 7.5
+    },
+    {
+      "label": "25 mg Generic 90 pills",
+      "price": 14.0
+    }
+  ],
+  "1076": [
+    {
+      "label": "Alfusozin 10 mg 50 TABLET(S)",
+      "price": 32.99
+    },
+    {
+      "label": "Alfusozin 10 mg 90 TABLET(S) + 10 FREE!",
+      "price": 59.99
+    },
+    {
+      "label": "Alfusozin 10 mg 180 TABLET(S) + 20 FREE!",
+      "price": 112.99
+    }
+  ],
+  "758": [
+    {
+      "label": "Indomethacin 50 mg 90 TABLET(S) + 10 FREE!",
+      "price": 26.99
+    },
+    {
+      "label": "Indomethacin 50 mg 180 TABLET(S) + 20 FREE!",
+      "price": 45.99
+    },
+    {
+      "label": "Indomethacin 50 mg 270 TABLET(S) + 30 FREE!",
+      "price": 62.99
+    }
+  ],
+  "959": [
+    {
+      "label": "500mg Generic 30 Tablets",
+      "price": 15.0
+    },
+    {
+      "label": "500mg Generic 50 Tablets",
+      "price": 22.0
+    }
+  ],
+  "1073": [
+    {
+      "label": "Allopurinol 100 mg 90 TABLET(S) + 10 FREE!",
+      "price": 20.99
+    },
+    {
+      "label": "Allopurinol 100 mg 50 TABLET(S)",
+      "price": 13.99
+    },
+    {
+      "label": "Allopurinol 100 mg 180 TABLET(S) + 20 FREE!",
+      "price": 38.99
+    }
+  ],
+  "1578": [
+    {
+      "label": "Bacteriostatic Water 30 ml 2 Vial",
+      "price": 16.0
+    }
+  ],
+  "1592": [
+    {
+      "label": "Fertigyn HCG 2000 iu 1 VIALS",
+      "price": 20.0
+    },
+    {
+      "label": "Fertigyn HCG 2000 iu 3 VIALS + 1 Puretrig 5000 iu Free",
+      "price": 60.0
+    },
+    {
+      "label": "Fertigyn HCG 5000 iu 1 VIALS",
+      "price": 29.0
+    },
+    {
+      "label": "Fertigyn HCG 5000 iu 3 VIALS + 1 Puretrig 5000 iu Free",
+      "price": 85.0
+    },
+    {
+      "label": "Fertigyn HCG 10000 iu 1 VIALS",
+      "price": 33.0
+    },
+    {
+      "label": "Fertigyn HCG 10000 iu 3 VIALS + 1 Puretrig 5000 iu Free",
+      "price": 96.5
+    }
+  ],
+  "1579": [
+    {
+      "label": "HCG KIT 23 DAYS (With HCG) + 1 Puretrig 5000 iu Free",
+      "price": 75.0
+    }
+  ],
+  "1633": [
+    {
+      "label": "HCG KIT 46 DAYS + 1 Puretrig 5000 iu Free",
+      "price": 135.0
+    }
+  ],
+  "2004": [
+    {
+      "label": "HCGCAN 5000 IU 1 + 1 FREE",
+      "price": 20.0
+    },
+    {
+      "label": "HCGCAN 5000 IU 2 + 2 FREE",
+      "price": 40.0
+    },
+    {
+      "label": "HCGCAN 5000 IU 3 + 3 FREE + 1 Puretrig 5000 iu Free",
+      "price": 60.0
+    }
+  ],
+  "1617": [
+    {
+      "label": "Lipotropic, MIC (Methionine, Inositol and Choline) 1",
+      "price": 45.0
+    },
+    {
+      "label": "Lipotropic, MIC (Methionine, Inositol and Choline) 3 set + 1 vial Free + 1 Puretrig 5000 iu Free",
+      "price": 120.0
+    },
+    {
+      "label": "Lipotropic, MIC (Methionine, Inositol and Choline) 5 Set + 1 vial Free",
+      "price": 180.0
+    }
+  ],
+  "1880": [
+    {
+      "label": "Lupi-HCG 5000 IU 1 VIAL",
+      "price": 15.0
+    },
+    {
+      "label": "Lupi-HCG 5000 IU 3 VIALS + 1 vial Free",
+      "price": 44.0
+    },
+    {
+      "label": "Lupi-HCG 5000 IU 5 VIALS",
+      "price": 72.0
+    }
+  ],
+  "2079": [
+    {
+      "label": "OVIGIL HP 5000 IU 1 + 1 FREE",
+      "price": 20.0
+    },
+    {
+      "label": "OVIGIL HP 5000 IU 2 + 2 FREE",
+      "price": 40.0
+    },
+    {
+      "label": "OVIGIL HP 5000 IU 3 + 3 FREE + 1 Puretrig 5000 iu Free",
+      "price": 60.0
+    }
+  ],
+  "1703": [
+    {
+      "label": "1 VIAL",
+      "price": 13.0
+    },
+    {
+      "label": "3 VIALS + FREE 1 VIALS",
+      "price": 39.0
+    }
+  ],
+  "890": [
+    {
+      "label": "Inj 1000 mcg/ml 5 AMPULE(S) X 2ML",
+      "price": 13.99
+    },
+    {
+      "label": "Inj 1000 mcg/ml 10 AMPULE(S) X 2ML",
+      "price": 25.99
+    },
+    {
+      "label": "Inj 1000 mcg/ml 20 AMPULE(S) X 2ML",
+      "price": 47.99
+    },
+    {
+      "label": "Inj Cyanocobalamin Vials 60 ml (RECOMENDED FOR HCG DIET)",
+      "price": 12.0
+    }
+  ],
+  "1759": [
+    {
+      "label": "Cyanocobalamin Vials 30 ml (RECOMENDED FOR HCG DIET)",
+      "price": 6.0
+    },
+    {
+      "label": "Cyanocobalamin Vials 60 ml (RECOMENDED FOR HCG DIET)",
+      "price": 12.0
+    }
+  ],
+  "1585": [
+    {
+      "label": "ZyhCG - 2000 i.u 1 Vial",
+      "price": 14.0
+    },
+    {
+      "label": "ZyhCG - 2000 i.u 3 Vials + 1 Puretrig 5000 iu Free",
+      "price": 40.0
+    },
+    {
+      "label": "ZyhCG - 5000 i.u 1 Vials",
+      "price": 20.0
+    },
+    {
+      "label": "ZyhCG - 5000 i.u 3 Vials + 1 Puretrig 5000 iu Free",
+      "price": 55.0
+    },
+    {
+      "label": "ZyhCG - 5000 i.u 4 Vials",
+      "price": 65.0
+    },
+    {
+      "label": "ZyhCG - 10000 i.u 1 Vial",
+      "price": 30.0
+    },
+    {
+      "label": "ZyhCG - 10000 i.u 3 Vials + 1 Puretrig 5000 iu Free",
+      "price": 85.0
+    }
+  ],
+  "765": [
+    {
+      "label": "0.5 mg 8 TABLET(S)",
+      "price": 51.99
+    },
+    {
+      "label": "0.5 mg 16 TABLET(S)",
+      "price": 92.99
+    },
+    {
+      "label": "0.5 mg 32 TABLET(S)",
+      "price": 174.99
+    }
+  ],
+  "1102": [
+    {
+      "label": "5mg Generic 90 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "5mg Generic 180 tablets",
+      "price": 20.0
+    }
+  ],
+  "1613": [
+    {
+      "label": "= 75 i.u generic = 1 box",
+      "price": 43.99
+    },
+    {
+      "label": "= 75 i.u generic = 2 box",
+      "price": 82.0
+    },
+    {
+      "label": "= 150i.u generic = 1 box",
+      "price": 70.99
+    },
+    {
+      "label": "= 150i.u generic = 2 box",
+      "price": 135.0
+    }
+  ],
+  "919": [
+    {
+      "label": "Naprosyn (Naproxen) (Naxen) 250mg 30 TABLET(S)",
+      "price": 7.28
+    },
+    {
+      "label": "Naprosyn (Naproxen) (Naxen) 250mg 60 TABLET(S)",
+      "price": 14.56
+    },
+    {
+      "label": "Naprosyn (Naproxen) (Naxen) 250mg 90 TABLET(S)",
+      "price": 21.84
+    },
+    {
+      "label": "Naprosyn (Naproxen) (Naxen) 500mg 30 TABLET(S)",
+      "price": 13.3
+    },
+    {
+      "label": "Naprosyn (Naproxen) (Naxen) 500mg 60 TABLET(S)",
+      "price": 26.6
+    },
+    {
+      "label": "Naprosyn (Naproxen) (Naxen) 500mg 90 TABLET(S)",
+      "price": 39.9
+    },
+    {
+      "label": "Naprosyn (Naproxen) (Naxen) 750mg 30 TABLET(S)",
+      "price": 31.03
+    },
+    {
+      "label": "Naprosyn (Naproxen) (Naxen) 750mg 60 TABLET(S)",
+      "price": 62.06
+    },
+    {
+      "label": "Naprosyn (Naproxen) (Naxen) 750mg 90 TABLET(S)",
+      "price": 93.09
+    }
+  ],
+  "1464": [
+    {
+      "label": "Wysolone () 5mg 500 Tablets",
+      "price": 25.0
+    },
+    {
+      "label": "Wysolone () 10mg 500 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "Wysolone () 20mg 500 tablets",
+      "price": 85.0
+    }
+  ],
+  "768": [
+    {
+      "label": "25 mcg 50 TABLET(S)",
+      "price": 4.0
+    },
+    {
+      "label": "25 mcg 100 TABLET(S)",
+      "price": 7.0
+    },
+    {
+      "label": "50 mcg 50 TABLET(S)",
+      "price": 4.0
+    },
+    {
+      "label": "50 mcg 100 TABLET(S)",
+      "price": 7.0
+    },
+    {
+      "label": "75 mcg 50 TABLET(S)",
+      "price": 4.0
+    },
+    {
+      "label": "75 mcg 100 TABLET(S)",
+      "price": 7.0
+    },
+    {
+      "label": "100 mcg 50 TABLET(S)",
+      "price": 4.0
+    },
+    {
+      "label": "100 mcg 100 TABLET(S)",
+      "price": 7.0
+    },
+    {
+      "label": "175 mcg 50 TABLET(S)",
+      "price": 6.0
+    },
+    {
+      "label": "175 mcg 100 TABLET(S)",
+      "price": 11.0
+    },
+    {
+      "label": "200 mcg 50 TABLET(S)",
+      "price": 7.0
+    },
+    {
+      "label": "200 mcg 100 TABLET(S)",
+      "price": 13.0
+    }
+  ],
+  "771": [
+    {
+      "label": "1.25 mg 30 TABLET(S)",
+      "price": 11.5
+    },
+    {
+      "label": "1.25 mg 90 TABLET(S)",
+      "price": 33.0
+    }
+  ],
+  "770": [
+    {
+      "label": "Clomiphene 25 mg 100 TABLET(S)",
+      "price": 20.0
+    },
+    {
+      "label": "Clomiphene 50 mg 60 TABLET(S)",
+      "price": 24.0
+    },
+    {
+      "label": "Clomiphene 50 mg 50 TABLET(S)",
+      "price": 20.0
+    },
+    {
+      "label": "Clomiphene 50 mg 90 TABLET(S)",
+      "price": 36.0
+    },
+    {
+      "label": "Clomiphene 100 mg 60 TABLET(S)",
+      "price": 17.0
+    },
+    {
+      "label": "Clomiphene 100 mg 50 TABLET(S)",
+      "price": 14.0
+    },
+    {
+      "label": "Clomiphene 100 mg 90 TABLET(S)",
+      "price": 26.0
+    }
+  ],
+  "2056": [
+    {
+      "label": "28 Tablets",
+      "price": 290.0
+    },
+    {
+      "label": "56 Tablets",
+      "price": 560.0
+    },
+    {
+      "label": "84 Tablets",
+      "price": 850.0
+    }
+  ],
+  "1484": [
+    {
+      "label": "300 mg Generic 90 tablets",
+      "price": 120.0
+    },
+    {
+      "label": "300 mg Generic 180 tablets",
+      "price": 220.0
+    },
+    {
+      "label": "600 mg Generic 90 tablets",
+      "price": 318.0
+    },
+    {
+      "label": "600 mg Generic 180 tablets",
+      "price": 600.0
+    }
+  ],
+  "1467": [
+    {
+      "label": "100 mg generic 30 tablets",
+      "price": 30.0
+    },
+    {
+      "label": "100 mg generic 90 tablets",
+      "price": 70.0
+    }
+  ],
+  "1893": [
+    {
+      "label": "Avanafil 100 mg 10 pills",
+      "price": 90.0
+    },
+    {
+      "label": "Avanafil 100 mg 30 pills",
+      "price": 178.0
+    },
+    {
+      "label": "Avanafil 100 mg 90 pills",
+      "price": 410.0
+    }
+  ],
+  "1287": [
+    {
+      "label": "50 mg 12 TABLET(S) + 12 FREE!",
+      "price": 24.0
+    },
+    {
+      "label": "100 mg 12 TABLET(S) + 12 FREE!",
+      "price": 48.0
+    }
+  ],
+  "1852": [
+    {
+      "label": "cenforce (Sildenafil) 100 mg 30 pills",
+      "price": 25.0
+    },
+    {
+      "label": "cenforce (Sildenafil) 100 mg 50 pills",
+      "price": 40.0
+    },
+    {
+      "label": "cenforce (Sildenafil) 100 mg 300 pills",
+      "price": 199.0
+    }
+  ],
+  "1853": [
+    {
+      "label": "cenforce (Sildenafil) 150 mg 30 pills",
+      "price": 30.0
+    },
+    {
+      "label": "cenforce (Sildenafil) 150 mg 50 pills",
+      "price": 35.0
+    },
+    {
+      "label": "cenforce (Sildenafil) 150 mg 300 pills",
+      "price": 210.0
+    }
+  ],
+  "1854": [
+    {
+      "label": "cenforce (Sildenafil) 200 mg 30 pills",
+      "price": 40.0
+    },
+    {
+      "label": "cenforce (Sildenafil) 200 mg 50 pills",
+      "price": 70.0
+    },
+    {
+      "label": "cenforce (Sildenafil) 200 mg 300 pills",
+      "price": 420.0
+    }
+  ],
+  "2137": [
+    {
+      "label": "Cenforce Gold 100 mg 30 pills",
+      "price": 40.0
+    },
+    {
+      "label": "Cenforce Gold 100 mg 50 pills",
+      "price": 70.0
+    },
+    {
+      "label": "Cenforce Gold 100 mg 300 pills",
+      "price": 420.0
+    }
+  ],
+  "1855": [
+    {
+      "label": "Cenforce Soft (Sildenafil) 100 mg 30 pills",
+      "price": 30.0
+    },
+    {
+      "label": "Cenforce Soft (Sildenafil) 100 mg 50 pills",
+      "price": 35.0
+    },
+    {
+      "label": "Cenforce Soft (Sildenafil) 100 mg 300 pills",
+      "price": 210.0
+    }
+  ],
+  "1934": [
+    {
+      "label": "10 sachets",
+      "price": 28.0
+    },
+    {
+      "label": "20 sachets",
+      "price": 56.0
+    }
+  ],
+  "1843": [
+    {
+      "label": "Cialis 10mg Generic 30 TABLET(S)",
+      "price": 13.99
+    },
+    {
+      "label": "Cialis 10mg Generic 50 TABLET(S)",
+      "price": 22.99
+    },
+    {
+      "label": "Cialis 10mg Generic 90 TABLET(S)",
+      "price": 40.0
+    }
+  ],
+  "1844": [
+    {
+      "label": "Cialis 20mg Generic 30 TABLET(S)",
+      "price": 22.0
+    },
+    {
+      "label": "Cialis 20mg Generic 50 TABLET(S)",
+      "price": 37.0
+    },
+    {
+      "label": "Cialis 20mg Generic 100 TABLET(S)",
+      "price": 70.0
+    }
+  ],
+  "1845": [
+    {
+      "label": "100 Sachets",
+      "price": 99.0
+    },
+    {
+      "label": "250 Sachets",
+      "price": 150.0
+    },
+    {
+      "label": "500 Sachets",
+      "price": 250.0
+    }
+  ],
+  "1846": [
+    {
+      "label": "100 Gel Caps",
+      "price": 99.0
+    },
+    {
+      "label": "250 Gel Caps",
+      "price": 150.0
+    },
+    {
+      "label": "500 Gel Caps",
+      "price": 250.0
+    }
+  ],
+  "1847": [
+    {
+      "label": "100 PILLS",
+      "price": 99.0
+    },
+    {
+      "label": "250 PILLS",
+      "price": 150.0
+    },
+    {
+      "label": "500 PILLS",
+      "price": 250.0
+    }
+  ],
+  "1319": [
+    {
+      "label": "0.2 mg Generic 90 capsules",
+      "price": 24.0
+    },
+    {
+      "label": "0.2 mg Generic 180 capsules",
+      "price": 45.0
+    },
+    {
+      "label": "0.4 mg Generic 90 capsules",
+      "price": 35.0
+    },
+    {
+      "label": "0.4 mg Generic 180 capsules",
+      "price": 65.0
+    }
+  ],
+  "1283": [
+    {
+      "label": "100 mg 20 TABLET(S) + 20 FREE!",
+      "price": 63.0
+    },
+    {
+      "label": "100 mg 12 TABLET(S) + 12 FREE!",
+      "price": 35.0
+    }
+  ],
+  "1290": [
+    {
+      "label": "Mix 5 grams 7 flavors",
+      "price": 35.0
+    },
+    {
+      "label": "Mix 5 grams 14 flavors",
+      "price": 70.0
+    }
+  ],
+  "1454": [
+    {
+      "label": "20 mg 30 pills",
+      "price": 25.0
+    },
+    {
+      "label": "20 mg 50 pills",
+      "price": 45.0
+    },
+    {
+      "label": "20 mg 300 pills",
+      "price": 300.0
+    },
+    {
+      "label": "40 mg 30 pills",
+      "price": 40.0
+    },
+    {
+      "label": "40 mg 50 pills",
+      "price": 75.0
+    },
+    {
+      "label": "40 mg 300 pills",
+      "price": 199.0
+    },
+    {
+      "label": "60 mg 30 pills",
+      "price": 50.0
+    },
+    {
+      "label": "60 mg 50 pills",
+      "price": 90.0
+    },
+    {
+      "label": "60 mg 300 pills",
+      "price": 499.0
+    }
+  ],
+  "1470": [
+    {
+      "label": "100 mg generic 4 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "100 mg generic 20 tablets",
+      "price": 55.0
+    }
+  ],
+  "1631": [
+    {
+      "label": "Suhagra (Sildanafil Citrate) 50 mg 40 TABLET(S)",
+      "price": 31.0
+    },
+    {
+      "label": "Suhagra (Sildanafil Citrate) 100 mg 40 TABLET(S)",
+      "price": 33.0
+    }
+  ],
+  "1927": [
+    {
+      "label": "3 Ampules",
+      "price": 58.0
+    },
+    {
+      "label": "5 ampules",
+      "price": 89.0
+    },
+    {
+      "label": "10 ampules",
+      "price": 170.0
+    }
+  ],
+  "1931": [
+    {
+      "label": "3 ampules",
+      "price": 62.0
+    },
+    {
+      "label": "5 ampules",
+      "price": 95.0
+    },
+    {
+      "label": "10 ampules",
+      "price": 180.0
+    }
+  ],
+  "1980": [
+    {
+      "label": "Testosterone Soft Gel 40mg 30 Pills",
+      "price": 12.1
+    },
+    {
+      "label": "Testosterone Soft Gel 40mg 90 Pills",
+      "price": 35.0
+    }
+  ],
+  "1662": [
+    {
+      "label": "50 mg 30 PILLS",
+      "price": 25.0
+    },
+    {
+      "label": "50 mg 90 PILLS",
+      "price": 55.0
+    },
+    {
+      "label": "100 mg 30 PILLS",
+      "price": 30.0
+    },
+    {
+      "label": "100 mg 90 PILLS",
+      "price": 70.0
+    },
+    {
+      "label": "Viagra SOFT 100 PILLS",
+      "price": 99.0
+    },
+    {
+      "label": "Viagra SOFT 250 PILLS",
+      "price": 150.0
+    },
+    {
+      "label": "Viagra SOFT 500 PILLS",
+      "price": 250.0
+    },
+    {
+      "label": "Viagra Oral JELLY 100 Sachets",
+      "price": 99.0
+    },
+    {
+      "label": "Viagra Oral JELLY 250 Sachets",
+      "price": 150.0
+    },
+    {
+      "label": "Viagra Oral JELLY 500 Sachets",
+      "price": 250.0
+    },
+    {
+      "label": "Viagra Super Active 100 PILLS",
+      "price": 99.0
+    },
+    {
+      "label": "Viagra Super Active 250 PILLS",
+      "price": 150.0
+    },
+    {
+      "label": "Viagra Super Active 500 PILLS",
+      "price": 250.0
+    }
+  ],
+  "1848": [
+    {
+      "label": "Vidalista (Tadalafil) 20mg 30 pills",
+      "price": 15.0
+    },
+    {
+      "label": "Vidalista (Tadalafil) 20mg 50 pills",
+      "price": 25.0
+    },
+    {
+      "label": "Vidalista (Tadalafil) 20mg 300 pills",
+      "price": 150.0
+    }
+  ],
+  "1849": [
+    {
+      "label": "Vidalista (Tadalafil) 40mg 30 pills",
+      "price": 20.0
+    },
+    {
+      "label": "Vidalista (Tadalafil) 40mg 50 pills",
+      "price": 35.0
+    },
+    {
+      "label": "Vidalista (Tadalafil) 40mg 300 pills",
+      "price": 199.0
+    }
+  ],
+  "1850": [
+    {
+      "label": "Vidalista (Tadalafil) 60mg 30 pills",
+      "price": 25.0
+    },
+    {
+      "label": "Vidalista (Tadalafil) 60mg 50 pills",
+      "price": 45.0
+    },
+    {
+      "label": "Vidalista (Tadalafil) 60mg 300 pills",
+      "price": 250.0
+    }
+  ],
+  "1851": [
+    {
+      "label": "Vidalista Black (Tadalafil) 80 mg 30 pills",
+      "price": 45.0
+    },
+    {
+      "label": "Vidalista Black (Tadalafil) 80 mg 50 pills",
+      "price": 75.0
+    },
+    {
+      "label": "Vidalista Black (Tadalafil) 80 mg 300 pills",
+      "price": 420.0
+    }
+  ],
+  "1373": [
+    {
+      "label": "Abilify (Aripiprazole) 5 mg Generic 30 tablets",
+      "price": 12.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 5 mg Generic 50 tablets",
+      "price": 20.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 5 mg Generic 90 tablets",
+      "price": 36.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 10 mg Generic 30 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 10 mg Generic 50 tablets",
+      "price": 25.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 10 mg Generic 90 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 15 mg Generic 30 tablets",
+      "price": 18.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 15 mg Generic 50 tablets",
+      "price": 30.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 15 mg Generic 90 tablets",
+      "price": 54.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 20 mg Generic 30 tablets",
+      "price": 21.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 20 mg Generic 50 tablets",
+      "price": 35.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 20 mg Generic 90 tablets",
+      "price": 63.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 30 mg Generic 30 tablets",
+      "price": 27.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 30 mg Generic 50 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "Abilify (Aripiprazole) 30 mg Generic 90 tablets",
+      "price": 81.0
+    }
+  ],
+  "889": [
+    {
+      "label": "Azilect (Rasaginine) 0.5mg Generic 50 TABLET(S)",
+      "price": 50.0
+    },
+    {
+      "label": "Azilect (Rasaginine) 1 Mg Generic 50 TABLET(S)",
+      "price": 160.0
+    }
+  ],
+  "1497": [
+    {
+      "label": "25 mg Generic 30 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "25 mg Generic 50 tablets",
+      "price": 25.0
+    },
+    {
+      "label": "25 mg Generic 90 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "50 mg Generic 30 tablets",
+      "price": 21.0
+    },
+    {
+      "label": "50 mg Generic 50 tablets",
+      "price": 35.0
+    },
+    {
+      "label": "50 mg Generic 90 tablets",
+      "price": 63.0
+    },
+    {
+      "label": "100 mg Generic 30 tablets",
+      "price": 27.0
+    },
+    {
+      "label": "100 mg Generic 50 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "100 mg Generic 90 tablets",
+      "price": 81.0
+    }
+  ],
+  "876": [
+    {
+      "label": "Nootropil (Piracetam) 1200mg Generic 30 Tabs",
+      "price": 30.0
+    },
+    {
+      "label": "Nootropil (Piracetam) 1200mg Generic 60 Tabs",
+      "price": 56.0
+    }
+  ],
+  "855": [
+    {
+      "label": "Quetiapine 50 mg 120 TABLET(S)",
+      "price": 95.99
+    },
+    {
+      "label": "Quetiapine 50 mg 60 TABLET(S)",
+      "price": 52.99
+    },
+    {
+      "label": "Quetiapine 100 mg 60 TABLET(S)",
+      "price": 62.99
+    },
+    {
+      "label": "Quetiapine 100 mg 120 TABLET(S)",
+      "price": 114.99
+    },
+    {
+      "label": "Quetiapine 300 mg 60 TABLET(S)",
+      "price": 146.99
+    },
+    {
+      "label": "Quetiapine 300 mg 120 TABLET(S)",
+      "price": 268.99
+    }
+  ],
+  "943": [
+    {
+      "label": "SINEMET (CARBIDOPA/LEVODOPA) 100/10MG GENERIC 30 tablets",
+      "price": 9.5
+    },
+    {
+      "label": "SINEMET (CARBIDOPA/LEVODOPA) 100/10MG GENERIC 50 tablets",
+      "price": 16.5
+    },
+    {
+      "label": "SINEMET (CARBIDOPA/LEVODOPA) 100/25MG GENERIC 30 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "SINEMET (CARBIDOPA/LEVODOPA) 100/25MG GENERIC 50 tablets",
+      "price": 18.0
+    },
+    {
+      "label": "SINEMET (CARBIDOPA/LEVODOPA) 250/25MG GENERIC 30 tablets",
+      "price": 18.0
+    },
+    {
+      "label": "SINEMET (CARBIDOPA/LEVODOPA) CR 200/50MG GENERIC 50 tablets",
+      "price": 35.0
+    }
+  ],
+  "1380": [
+    {
+      "label": "SOLIAN (AMISULPRIDE) 50MG GENERIC 50 tabs",
+      "price": 16.0
+    },
+    {
+      "label": "SOLIAN (AMISULPRIDE) 50MG GENERIC 90 tabs",
+      "price": 27.0
+    },
+    {
+      "label": "SOLIAN (AMISULPRIDE) 100MG GENERIC 50 tabs",
+      "price": 24.0
+    },
+    {
+      "label": "SOLIAN (AMISULPRIDE) 100MG GENERIC 90 tabs",
+      "price": 40.0
+    },
+    {
+      "label": "SOLIAN (AMISULPRIDE) 200MG GENERIC 50 tabs",
+      "price": 40.0
+    },
+    {
+      "label": "SOLIAN (AMISULPRIDE) 200MG GENERIC 90 tabs",
+      "price": 65.0
+    }
+  ],
+  "1161": [
+    {
+      "label": "25 mg Generic 30 tablets",
+      "price": 9.0
+    },
+    {
+      "label": "25 mg Generic 50 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "50 mg Generic 30 tablets",
+      "price": 12.0
+    },
+    {
+      "label": "50 mg Generic 50 tablets",
+      "price": 20.0
+    },
+    {
+      "label": "100 mg Generic 30 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "100 mg Generic 50 tablets",
+      "price": 25.0
+    }
+  ],
+  "1239": [
+    {
+      "label": "25 mg Generic 50 capsules",
+      "price": 12.0
+    },
+    {
+      "label": "50 mg Generic 50 capsules",
+      "price": 18.0
+    },
+    {
+      "label": "100 mg Generic 50 capsules",
+      "price": 32.0
+    }
+  ],
+  "1545": [
+    {
+      "label": "ER = 15 mg Generic = 10 tablets",
+      "price": 10.2
+    },
+    {
+      "label": "ER = 15 mg Generic = 90 tablets",
+      "price": 91.8
+    },
+    {
+      "label": "ER = 30 mg Generic = 10 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "ER = 30 mg Generic = 90 tablets",
+      "price": 135.0
+    }
+  ],
+  "859": [
+    {
+      "label": "10 mg 90 TABLET(S) + 10 FREE!",
+      "price": 36.99
+    },
+    {
+      "label": "10 mg 30 TABLET(S)",
+      "price": 13.99
+    },
+    {
+      "label": "10 mg 50 TABLET(S)",
+      "price": 19.99
+    },
+    {
+      "label": "10 mg 180 TABLET(S) + 20 FREE!",
+      "price": 68.99
+    },
+    {
+      "label": "25 mg 30 TABLET(S)",
+      "price": 23.99
+    },
+    {
+      "label": "25 mg 50 TABLET(S)",
+      "price": 35.99
+    },
+    {
+      "label": "25 mg 90 TABLET(S) + 10 FREE!",
+      "price": 64.99
+    },
+    {
+      "label": "25 mg 180 TABLET(S) + 20 FREE!",
+      "price": 122.99
+    }
+  ],
+  "858": [
+    {
+      "label": "300 mg 30 CAPSULE(S)",
+      "price": 14.5
+    },
+    {
+      "label": "300 mg 60 CAPSULE(S)",
+      "price": 22.0
+    },
+    {
+      "label": "300 mg 90 CAPSULE(S)",
+      "price": 44.0
+    },
+    {
+      "label": "400 mg 30 CAPSULE(S)",
+      "price": 24.0
+    },
+    {
+      "label": "400 mg 60 CAPSULE(S)",
+      "price": 48.0
+    },
+    {
+      "label": "400 mg 90 CAPSULE(S)",
+      "price": 72.0
+    },
+    {
+      "label": "600 mg 30 CAPSULE(S)",
+      "price": 22.0
+    },
+    {
+      "label": "600 mg 60 CAPSULE(S)",
+      "price": 45.0
+    },
+    {
+      "label": "600 mg 90 CAPSULE(S)",
+      "price": 66.0
+    }
+  ],
+  "1164": [
+    {
+      "label": "25mg Generic 90 tablets",
+      "price": 70.0
+    },
+    {
+      "label": "25mg Generic 180 tablets",
+      "price": 130.0
+    }
+  ],
+  "856": [
+    {
+      "label": "500 mg 90 TABLET(S) + 10 FREE!",
+      "price": 33.0
+    },
+    {
+      "label": "500 mg 180 TABLET(S) + 20 FREE!",
+      "price": 59.99
+    }
+  ],
+  "870": [
+    {
+      "label": "60 mg Generic 30 tablets",
+      "price": 18.0
+    },
+    {
+      "label": "60 mg Generic 50 tablets",
+      "price": 30.0
+    },
+    {
+      "label": "60 mg Generic 90 tablets",
+      "price": 54.0
+    },
+    {
+      "label": "90 mg Generic 30 tablets",
+      "price": 27.0
+    },
+    {
+      "label": "90 mg Generic 50 tablets",
+      "price": 45.0
+    },
+    {
+      "label": "90 mg Generic 90 tablets",
+      "price": 81.0
+    },
+    {
+      "label": "120 mg Generic 30 tablets",
+      "price": 30.0
+    },
+    {
+      "label": "120 mg Generic 50 tablets",
+      "price": 50.0
+    },
+    {
+      "label": "120 mg Generic 90 tablets",
+      "price": 90.0
+    }
+  ],
+  "861": [
+    {
+      "label": "600 mg 90 TABLET(S) + 10 FREE!",
+      "price": 16.99
+    },
+    {
+      "label": "600 mg 180 TABLET(S) + 20 FREE!",
+      "price": 26.99
+    }
+  ],
+  "863": [
+    {
+      "label": "Celecoxib 100 mg 90 TABLET(S) + 10 FREE!",
+      "price": 59.99
+    },
+    {
+      "label": "Celecoxib 100 mg 180 TABLET(S) + 20 FREE!",
+      "price": 104.99
+    },
+    {
+      "label": "Celecoxib 200 mg 90 CAPSULE(S) + 10 FREE!",
+      "price": 92.99
+    },
+    {
+      "label": "Celecoxib 200 mg 180 CAPSULE(S) + 20 FREE!",
+      "price": 165.99
+    }
+  ],
+  "1064": [
+    {
+      "label": "25 mg Generic 4 tablets",
+      "price": 6.4
+    },
+    {
+      "label": "25 mg Generic 10 tablets",
+      "price": 16.0
+    },
+    {
+      "label": "50 mg Generic 4 tablets",
+      "price": 10.0
+    },
+    {
+      "label": "50 mg Generic 10 tablets",
+      "price": 25.0
+    },
+    {
+      "label": "100 mg Generic 4 tablets",
+      "price": 14.4
+    },
+    {
+      "label": "100 mg Generic 10 tablets",
+      "price": 36.0
+    }
+  ],
+  "884": [
+    {
+      "label": "Generic 5mg 10 TABLET(S)",
+      "price": 40.0
+    },
+    {
+      "label": "Generic 5mg 30 TABLET(S)",
+      "price": 115.0
+    },
+    {
+      "label": "Melt 5mg Generic 8 TABLET(S)",
+      "price": 30.0
+    },
+    {
+      "label": "Melt 5mg Generic 24 TABLET(S)",
+      "price": 90.0
+    },
+    {
+      "label": "Melt 10mg Generic 8 TABLET(S)",
+      "price": 50.0
+    },
+    {
+      "label": "Melt 10mg Generic 24 TABLET(S)",
+      "price": 140.0
+    }
+  ],
+  "871": [
+    {
+      "label": "Medrol () = 4mg Brand = 90 Pills",
+      "price": 28.99
+    },
+    {
+      "label": "Medrol () = 4mg Brand = 180 Pills",
+      "price": 55.99
+    },
+    {
+      "label": "Medrol () = 8mg Brand = 90 Pills",
+      "price": 38.99
+    },
+    {
+      "label": "Medrol () = 8mg Brand = 180 Pills",
+      "price": 73.99
+    }
+  ],
+  "2023": [
+    {
+      "label": "Tapentadol 100 MG - 90 pills + 10 pills FREE",
+      "price": 40.0
+    },
+    {
+      "label": "Tapentadol 100 MG - 180 pills + 20 pills FREE",
+      "price": 75.0
+    },
+    {
+      "label": "Tapentadol 100 MG - 360 pills + 40 pills FREE",
+      "price": 125.0
+    }
+  ],
+  "1527": [
+    {
+      "label": "0.5 mg Generic 30 Tablets",
+      "price": 3.5
+    },
+    {
+      "label": "0.5 mg Generic 60 Tablets",
+      "price": 8.0
+    },
+    {
+      "label": "0.5 mg Generic 90 Tablets",
+      "price": 11.5
+    }
+  ],
+  "1996": [
+    {
+      "label": "Pirfenex ( Pirfenidone ) Generic 200 MG 30 Tabs",
+      "price": 21.0
+    },
+    {
+      "label": "Pirfenex ( Pirfenidone ) Generic 200 MG 50 Tabs",
+      "price": 34.0
+    },
+    {
+      "label": "Pirfenex ( Pirfenidone ) Generic 400 MG 30 Tabs",
+      "price": 45.0
+    },
+    {
+      "label": "Pirfenex ( Pirfenidone ) Generic 400 MG 50 Tabs",
+      "price": 60.0
+    }
+  ],
+  "872": [
+    {
+      "label": "333 mg 90 TABLET(S) + 10 FREE!",
+      "price": 83.99
+    },
+    {
+      "label": "333 mg 180 TABLET(S) + 20 FREE!",
+      "price": 157.99
+    }
+  ],
+  "1197": [
+    {
+      "label": "500 mg Generic 90 tablets",
+      "price": 60.0
+    },
+    {
+      "label": "500 mg Generic 180 tablets",
+      "price": 110.0
+    }
+  ],
+  "1721": [
+    {
+      "label": "Generic 50 mg = 10 tabs",
+      "price": 12.0
+    },
+    {
+      "label": "Generic 50 mg = 30 tabs",
+      "price": 32.0
+    }
+  ],
+  "873": [
+    {
+      "label": "150 mg Generic 30 TABLETS",
+      "price": 33.0
+    },
+    {
+      "label": "150 mg Generic 60 TABLETS",
+      "price": 43.0
+    },
+    {
+      "label": "150 mg Generic 90 TABLETS",
+      "price": 55.0
+    },
+    {
+      "label": "Wellbutrin (Bupropion) XL 300 mg Generic 30 TABLETS",
+      "price": 40.0
+    },
+    {
+      "label": "Wellbutrin (Bupropion) XL 300 mg Generic 60 TABLETS",
+      "price": 65.0
+    },
+    {
+      "label": "Wellbutrin (Bupropion) XL 300 mg Generic 90 TABLETS",
+      "price": 99.0
+    }
+  ],
+  "1905": [
+    {
+      "label": "Tretiheal (Tretinoin) Cream 0.1% (20gm) 1 Tube + 1 Tube FREE",
+      "price": 7.5
+    },
+    {
+      "label": "Tretiheal (Tretinoin) Cream 0.1% (20gm) 3 Tube/s + 3 Tube/s FREE",
+      "price": 22.5
+    },
+    {
+      "label": "Tretiheal (Tretinoin) Cream 0.1% (20gm) 5 Tube/s + 5 Tube/s FREE",
+      "price": 37.5
+    }
+  ],
+  "1075": [
+    {
+      "label": "120 mg 30 CAPSULE(S)",
+      "price": 32.8
+    },
+    {
+      "label": "120 mg 60 CAPSULE(S)",
+      "price": 65.55
+    },
+    {
+      "label": "120 mg 90 CAPSULE(S)",
+      "price": 98.4
+    }
+  ],
+  "1687": [
+    {
+      "label": "1 Pen",
+      "price": 140.0
+    },
+    {
+      "label": "Saxenda, Victoza (Liraglutide) 3 Pens",
+      "price": 410.0
+    }
+  ],
+  "1922": [
+    {
+      "label": "Fatty-Loss 4 Weeks",
+      "price": 75.0
+    },
+    {
+      "label": "Fatty-Loss 8 Weeks",
+      "price": 145.0
+    },
+    {
+      "label": "Fatty-Loss 12 Weeks",
+      "price": 215.0
+    }
+  ],
+  "1112": [
+    {
+      "label": "35 mg Generic 4 tabs",
+      "price": 14.99
+    },
+    {
+      "label": "35 mg Generic 8 tabs",
+      "price": 30.0
+    }
+  ],
+  "883": [
+    {
+      "label": "Arava (Leflunomide) 10 Mg Generic 30 TABLET(S)",
+      "price": 45.0
+    },
+    {
+      "label": "Arava (Leflunomide) 10 Mg Generic 60 TABLET(S",
+      "price": 55.0
+    },
+    {
+      "label": "Arava (Leflunomide) 10 Mg Generic 90 TABLET(S",
+      "price": 66.0
+    },
+    {
+      "label": "Arava (Leflunomide) 20 Mg Generic 30 TABLET(S)",
+      "price": 48.0
+    },
+    {
+      "label": "Arava (Leflunomide) 20 Mg Generic 60 TABLET(S",
+      "price": 58.0
+    },
+    {
+      "label": "Arava (Leflunomide) 20 Mg Generic 90 TABLET(S)",
+      "price": 75.0
+    }
+  ],
+  "1865": [
+    {
+      "label": "30 Tabs",
+      "price": 9.0
+    },
+    {
+      "label": "50 Tabs",
+      "price": 14.0
+    },
+    {
+      "label": "200 Tabs",
+      "price": 50.0
+    }
+  ],
+  "893": [
+    {
+      "label": "Depo-Provera (Medroxyprogesterone Acetate) 2 Injection 150 mg/ml",
+      "price": 21.0
+    },
+    {
+      "label": "Depo-Provera (Medroxyprogesterone Acetate) 1 Injection 150 mg/ml",
+      "price": 10.5
+    }
+  ],
+  "894": [
+    {
+      "label": "150 mg 10 TABLET(S)",
+      "price": 19.0
+    },
+    {
+      "label": "150 mg 30 TABLET(S)",
+      "price": 57.0
+    },
+    {
+      "label": "150 mg 50 TABLET(S)",
+      "price": 94.0
+    },
+    {
+      "label": "200 mg 32 TABLET(S)",
+      "price": 40.0
+    },
+    {
+      "label": "200 mg 64 TABLET(S)",
+      "price": 75.0
+    },
+    {
+      "label": "200 mg 128 TABLET(S)",
+      "price": 140.0
+    }
+  ],
+  "1714": [
+    {
+      "label": "1 Tube",
+      "price": 14.0
+    },
+    {
+      "label": "4 Tube",
+      "price": 54.0
+    },
+    {
+      "label": "6 Tube",
+      "price": 80.0
+    }
+  ],
+  "2009": [
+    {
+      "label": "Fliban (Flibanserin)100mg 12 Tablet",
+      "price": 45.0
+    },
+    {
+      "label": "Fliban (Flibanserin)100mg 20 Tablet",
+      "price": 70.0
+    },
+    {
+      "label": "Fliban (Flibanserin)100mg 40 Tablet",
+      "price": 135.0
+    }
+  ],
+  "955": [
+    {
+      "label": "35mg Generic 12 Tabs + 4 FREE!",
+      "price": 14.99
+    },
+    {
+      "label": "35mg Generic 40 Tabs + 12 FREE!",
+      "price": 43.0
+    },
+    {
+      "label": "70mg Generic 12 Tabs + 4 FREE!",
+      "price": 30.0
+    },
+    {
+      "label": "70mg Generic 40 Tabs + 12 FREE!",
+      "price": 90.0
+    }
+  ],
+  "954": [
+    {
+      "label": "Levora (Minovral In Canada) (Lo-Ovral) 150/30 Generic 21 Pills",
+      "price": 10.0
+    },
+    {
+      "label": "Levora (Minovral In Canada) (Lo-Ovral) 150/30 Generic 42 Pills",
+      "price": 19.0
+    }
+  ],
+  "1130": [
+    {
+      "label": "2.5 mg Generic 14 tablets",
+      "price": 13.0
+    },
+    {
+      "label": "2.5 mg Generic 28 tablets",
+      "price": 26.0
+    }
+  ],
+  "1726": [
+    {
+      "label": "Premarin 0.625mg 28 Tablets",
+      "price": 19.5
+    },
+    {
+      "label": "Premarin 0.625mg 56 Tablets",
+      "price": 39.0
+    },
+    {
+      "label": "Premarin 0.625mg 84 Tablets",
+      "price": 58.0
+    }
+  ],
+  "1801": [
+    {
+      "label": "100 mg 50 Gel Capsules",
+      "price": 18.0
+    },
+    {
+      "label": "100 mg 100 Gel Capsules",
+      "price": 34.0
+    },
+    {
+      "label": "200 mg 50 Gel Capsules",
+      "price": 29.0
+    },
+    {
+      "label": "200 mg 100 Gel Capsules",
+      "price": 55.0
+    },
+    {
+      "label": "400 mg 50 Gel Capsules",
+      "price": 54.0
+    },
+    {
+      "label": "400 mg 100 Gel Capsules",
+      "price": 99.0
+    },
+    {
+      "label": "100 mg 100 mg / 2ml 10 vials",
+      "price": 23.0
+    }
+  ],
+  "896": [
+    {
+      "label": "1 mg 28 TABLET(S)",
+      "price": 10.0
+    },
+    {
+      "label": "1 mg 56 TABLET(S)",
+      "price": 16.0
+    },
+    {
+      "label": "2 mg 28 TABLET(S)",
+      "price": 11.0
+    },
+    {
+      "label": "2 mg 56 TABLET(S)",
+      "price": 22.0
+    },
+    {
+      "label": "2 mg 84 TABLET(S)",
+      "price": 33.0
+    },
+    {
+      "label": "Vag Cream 15 Grams",
+      "price": 45.99
+    }
+  ],
+  "1272": [
+    {
+      "label": "2.5 mg Generic 50 tablets",
+      "price": 15.0
+    },
+    {
+      "label": "5 mg Generic 50 tablets",
+      "price": 22.0
+    },
+    {
+      "label": "10 mg Generic 50 tablets",
+      "price": 32.0
+    }
+  ],
+  "886": [
+    {
+      "label": "500 Mg Generic 30 TABLET(S)",
+      "price": 34.0
+    },
+    {
+      "label": "500 Mg Generic 50 TABLET(S)",
+      "price": 52.0
+    },
+    {
+      "label": "500 Mg Generic 90 TABLET(S)",
+      "price": 99.0
+    },
+    {
+      "label": "1000 Mg Generic 30 TABLET(S)",
+      "price": 41.0
+    },
+    {
+      "label": "1000 Mg Generic 50 TABLET(S)",
+      "price": 62.0
+    },
+    {
+      "label": "1000 Mg Generic 90 TABLET(S)",
+      "price": 115.0
+    }
+  ],
+  "1889": [
+    {
+      "label": "Yasmin - 3 Mg 21 Tablets",
+      "price": 19.0
+    },
+    {
+      "label": "Yasmin - 3 Mg 42 Tablets",
+      "price": 34.0
+    },
+    {
+      "label": "Yasmin - 3 Mg 84 Tablets",
+      "price": 58.0
+    }
+  ],
+  "513": [
+    {
+      "label": "20 Grams 20 GRAM(S)",
+      "price": 10.99
+    },
+    {
+      "label": "20 Grams 20 GRAM(S)",
+      "price": 10.99
+    }
+  ],
+  "1950": [
+    {
+      "label": "20mg 100 Tablet",
+      "price": 30.0
+    },
+    {
+      "label": "20mg 200 Tablet",
+      "price": 60.0
+    },
+    {
+      "label": "40mg 100 Tablet",
+      "price": 45.0
+    },
+    {
+      "label": "40mg 200 Tablet",
+      "price": 90.0
+    }
+  ],
+  "944": [
+    {
+      "label": "4mg 100 tablets",
+      "price": 51.0
+    },
+    {
+      "label": "4mg 50 tablets",
+      "price": 27.0
+    }
+  ],
+  "879": [
+    {
+      "label": "100mg Generic 50 Capsules",
+      "price": 15.0
+    },
+    {
+      "label": "100mg Generic 100 Caps",
+      "price": 28.0
+    },
+    {
+      "label": "50mg Generic 50 Capsules",
+      "price": 13.0
+    },
+    {
+      "label": "50mg Generic = 100 Capsules",
+      "price": 25.0
+    }
+  ]
+}

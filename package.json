@@ -1,0 +1,25 @@
+{
+  "name": "refillwell",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "next build --webpack && node scripts/build-worker.mjs",
+    "dev": "node scripts/preview.mjs",
+    "db:generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "4.1.13",
+    "next": "16.2.6",
+    "postcss": "8.5.6",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "tailwindcss": "4.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "22.18.0",
+    "@types/react": "19.2.2",
+    "drizzle-kit": "^0.31.4",
+    "drizzle-orm": "^0.44.5",
+    "typescript": "5.9.2"
+  }
+}

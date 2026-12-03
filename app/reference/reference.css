@@ -1,0 +1,10 @@
+.source-guide .rw-intro{max-width:76ch}
+.source-group{border-top:1px solid #d7e2db;display:grid;grid-template-columns:minmax(13rem,1fr) minmax(0,2fr);gap:clamp(1.5rem,5vw,5rem);padding:clamp(2rem,4vw,3.5rem) 0}
+.source-group h2{margin:0;font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.15;letter-spacing:-.045em}
+.source-group article{padding:1.15rem 0;border-bottom:1px solid #e1e7e2}
+.source-group article:first-child{padding-top:0}
+.source-group article:last-child{border-bottom:0;padding-bottom:0}
+.source-group h3{font-size:1.08rem;color:#155747;font-weight:650;margin:0 0 .35rem}
+.source-group h3 a{text-decoration:underline;text-decoration-color:#8da49b;text-underline-offset:.18em}
+.source-group article p{margin:0;line-height:1.55;color:#476458}
+@media(max-width:680px){.source-group{grid-template-columns:1fr}.source-guide .rw-follow{margin-top:1rem}}
