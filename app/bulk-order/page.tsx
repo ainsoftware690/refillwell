@@ -40,7 +40,7 @@ export default function BulkOrder() {
               if (!product) return;
               void submit(
                 "/api/enquiries",
-                { productId, quantity: Number(quantity) },
+                { productId, quantity: Number(quantity), email: new FormData(e.currentTarget).get("email") },
                 ({ enquiry }) =>
                   router.push(
                     "/orders/?enquiry=" + encodeURIComponent(enquiry.id),
@@ -48,6 +48,10 @@ export default function BulkOrder() {
               );
             }}
           >
+            <label>
+              Reply email
+              <input name="email" type="email" autoComplete="email" maxLength={254} required />
+            </label>
             <label>
               Find a product
               <input

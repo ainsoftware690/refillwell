@@ -20,6 +20,7 @@ export type Order = {
   total: number;
 };
 export type Enquiry = {
+  email?: string;
   id: string;
   status: string;
   createdAt: string;

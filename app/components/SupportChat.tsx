@@ -14,12 +14,14 @@ export function Messages({chat}:{chat:Chat}){
  return <div className="sc-messages" ref={list} role="log" aria-label="Conversation">{chat.messages.map((m,i)=><div key={i} className={'sc-bubble sc-'+m.role.toLowerCase()}><b>{m.role}</b><p>{m.text}</p></div>)}</div>
 }
 export function Delivery({chat}:{chat:Chat}){
- return <p role="status">{chat.delivery==="submitted"?"Transcript submitted for email delivery to you and the support team.":"Transcript saved. Email delivery is pending."}</p>
+ return <p role="status">{chat.delivery==="submitted"?"Chat saved. Email notifications submitted for delivery.":"Transcript saved. Email delivery is pending."}</p>
 }
 export default function SupportChat(){
  const [open,setOpen]=useState(false),[chat,setChat]=useState<Chat|null>(null),[id,setId]=useState(""),[draft,setDraft]=useState(""),[busy,setBusy]=useState(false),[error,setError]=useState(""),[loaded,setLoaded]=useState(false);
  const trigger=useRef<HTMLButtonElement>(null),title=useRef<HTMLHeadingElement>(null);
- useEffect(()=>{setId(sessionStorage.getItem("rw-chat-ticket")||"");setLoaded(true)},[]);
+ useEffect(()=>{const ticket=new URLSearchParams(location.search).get("ticket");
+ if(ticket && /^CHAT-[a-f0-9-]{36}$/i.test(ticket)){setId(ticket);setOpen(true)}
+ else {setId(sessionStorage.getItem("rw-chat-ticket")||"");}setLoaded(true)},[]);
  useEffect(()=>{if(open)title.current?.focus()},[open]);
  useEffect(()=>{if(!open||!id||busy||chat?.status==="closed")return;
  let active=true; const refresh=async()=>{try{const c=await chatApi<Chat>("/api/chat?id="+encodeURIComponent(id));if(active)setChat(c)}catch(e){if(active)setError((e as Error).message)}};
@@ -37,7 +39,7 @@ export default function SupportChat(){
  <label>Full name<input name="name" autoComplete="name" required minLength={2} maxLength={90}/></label>
  <label>Email address<input name="email" type="email" autoComplete="email" required maxLength={254}/></label>
  <label>Phone number<input name="phone" type="tel" autoComplete="tel" required minLength={7} maxLength={30}/></label>
- <p className="sc-note">When you end the chat, we’ll use your email for the transcript and copy our support team. Please leave out private medical details.</p>
+ <p className="sc-note">You and our support team will receive ticket updates by email. Please leave out private medical details.</p>
  <button className="sc-primary" disabled={busy}>Start chat</button></form>}</div>:
  <><div className="sc-ticket">Ticket <strong>{chat.id}</strong></div><Messages chat={chat}/>
  <div className="sc-body">{chat.status==="closed"?<><Delivery chat={chat}/><button onClick={reset}>Start another chat</button></>:<>

@@ -21,8 +21,10 @@ await Promise.all([
   mkdir("dist/.openai", { recursive: true }),
   cp("out", "dist/client", { recursive: true }),
 ]);
+const withoutMailImport = source => source.replace('import { deliver } from "./mail.mjs";', "");
 const entry =
-  (await readFile("worker/chat.mjs","utf8")) + "\n" + handler.replace('import { supportChat } from "./chat.mjs";', "") +
+  (await readFile("worker/mail.mjs","utf8")) + "\n" +
+  withoutMailImport(await readFile("worker/chat.mjs","utf8")) + "\n" + withoutMailImport(handler).replace('import { supportChat } from "./chat.mjs";', "") +
   "\nconst api = makeStore(" +
   JSON.stringify(catalog) +
   ");\n" +

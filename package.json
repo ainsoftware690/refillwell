@@ -5,9 +5,13 @@
   "scripts": {
     "build": "next build --webpack && node scripts/build-worker.mjs",
     "dev": "node scripts/preview.mjs",
-    "db:generate": "drizzle-kit generate"
+    "db:generate": "drizzle-kit generate",
+    "build:server": "node scripts/build-server.mjs",
+    "db:migrate": "node scripts/migrate.mjs",
+    "start": "next start"
   },
   "dependencies": {
+    "@libsql/client": "^0.18.0",
     "@tailwindcss/postcss": "4.1.13",
     "next": "16.2.6",
     "postcss": "8.5.6",

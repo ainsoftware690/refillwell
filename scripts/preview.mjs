@@ -74,13 +74,20 @@ http
           headers.set("oai-authenticated-user-id","local-support-test");
           headers.set("oai-authenticated-user-email","contact@refillswell.com");
         }
+        const localReviewer = process.argv.includes("--local-reviewer") &&
+          host === "127.0.0.1" && req.socket.remoteAddress === host &&
+          req.headers.host === host + ":" + port;
+        if (localReviewer && ["/api/admin/mail", "/api/admin/orders", "/api/review", "/api/chat/desk"].includes(url.pathname)) {
+          headers.set("oai-authenticated-user-id", "local-order-reviewer");
+          headers.set("oai-authenticated-user-email", "contact@refillswell.com");
+        }
         const reply = await api(
           new Request(url, {
             method: req.method,
             headers,
             body: raw.length ? Buffer.concat(raw) : undefined,
           }),
-          { DB, CHAT_AGENT_EMAIL: "contact@refillswell.com", RESEND_API_KEY: process.env.RESEND_API_KEY, CHAT_FROM_EMAIL: process.env.CHAT_FROM_EMAIL, CHAT_CONTACT_EMAIL: process.env.CHAT_CONTACT_EMAIL },
+          { DB, RW_REVIEWER_ID: localReviewer ? "local-order-reviewer" : undefined, CHAT_AGENT_EMAIL: "contact@refillswell.com", RESEND_API_KEY: process.env.RESEND_API_KEY, CHAT_FROM_EMAIL: process.env.CHAT_FROM_EMAIL, CHAT_CONTACT_EMAIL: process.env.CHAT_CONTACT_EMAIL },
         );
         const body = await reply.text();
         res.writeHead(reply.status, Object.fromEntries(reply.headers));

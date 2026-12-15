@@ -61,6 +61,7 @@ export default function Orders() {
         >
           Bulk enquiries{data && " (" + data.enquiries.length + ")"}
         </button>
+        {data?.canReview && <Link className="rw-textlink" href="/admin/orders/">Open order desk</Link>}
         {data?.canReview && (
           <Link className="rw-textlink" href="/orders/review/">
             Open review queue

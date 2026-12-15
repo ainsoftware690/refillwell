@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { changeCart } from "../store";
-import { Icon } from "../icons";
+
 import { useCartLines } from "../cart/lines";
 import {
   CommercePage,
@@ -23,13 +23,15 @@ export default function Checkout() {
       (n, item) => n + Math.round(item.unitPrice * 100) * item.quantity,
       0,
     ) / 100;
-  function place() {
+  function place(event: React.FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const email = new FormData(event.currentTarget).get("email");
     const items = lines.map(({ product, packIndex, quantity }) => ({
       productId: product.id,
       packIndex,
       quantity,
     }));
-    void submit("/api/orders", { items }, ({ order }) => {
+    void submit("/api/orders", { items, email }, ({ order }) => {
       setRedirecting(true);
       for (const line of lines) changeCart(line.key, -line.quantity);
       router.replace("/orders/?confirmed=" + encodeURIComponent(order.id));
@@ -68,7 +70,7 @@ export default function Checkout() {
               Edit cart
             </Link>
           </section>
-          <aside className="rw-aside">
+          <form className="rw-aside rw-form" onSubmit={place}>
             <h2>Order request</h2>
             <div className="rw-price-row">
               <span>Catalog subtotal</span>
@@ -82,11 +84,8 @@ export default function Checkout() {
               Submitting records an order request. You can check its status in
               My requests. No payment is collected or shipment created here.
             </p>
-            <div className="rw-note">
-              <Icon name="bag" size={19} />
-              <span>Only product details and quantities are needed.</span>
-            </div>
-            <button className="rw-btn" disabled={busy} onClick={place}>
+            <label>Confirmation email<input name="email" type="email" autoComplete="email" maxLength={254} required /></label>
+            <button className="rw-btn" disabled={busy}>
               {busy ? "Submitting…" : "Submit order request"}
             </button>
             {error && (
@@ -94,7 +93,7 @@ export default function Checkout() {
                 {error}
               </p>
             )}
-          </aside>
+          </form>
         </div>
       )}
     </CommercePage>

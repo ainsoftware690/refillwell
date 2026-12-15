@@ -1,3 +1,4 @@
+import { deliver } from "./mail.mjs";
 import { supportChat } from "./chat.mjs";
 const uuid = /^[a-f\d]{8}(?:-[a-f\d]{4}){3}-[a-f\d]{12}$/i;
 const encoder = new TextEncoder();
@@ -170,9 +171,47 @@ export function makeStore(products) {
           503,
           "Request storage is temporarily unavailable. Please try again.",
         );
-      const path = new URL(request.url).pathname;
+      const path = new URL(request.url).pathname.replace(/\/+$/, "");
       const me = await visitor(request, env);
       if (path === "/api/chat" || path === "/api/chat/desk") return supportChat({request,env,me,path,products,response,readJson,RequestError,digest}).catch(error => response({error:error instanceof RequestError ? error.message : "Chat is temporarily unavailable."},error instanceof RequestError ? error.status : 503));
+      if (path === "/api/admin/mail") {
+        if (!me.canReview) throw new RequestError(403,"Reviewer access is required.");
+        if (request.method === "POST") {
+          const { ref } = await readJson(request);
+          if (typeof ref !== "string") throw new RequestError(400,"Select a request.");
+          await deliver(env,ref);
+        }
+        const pending = await env.DB.prepare("SELECT ref,event,recipient FROM mail_jobs WHERE submitted IS NULL ORDER BY created LIMIT 100").all();
+        return response({pending:pending.results});
+      }
+      if (path === "/api/admin/orders") {
+        if (!me.canReview) throw new RequestError(403, "Reviewer access is required.");
+        const params = new URL(request.url).searchParams;
+        if (request.method === "GET") {
+          const id = params.get("id");
+          if (id) {
+            const history = await env.DB.prepare("SELECT revision, status, assignee, note, created_at FROM order_events WHERE order_id=? ORDER BY revision DESC").bind(id).all();
+            return response({ events: history.results });
+          }
+          const orders = await env.DB.prepare(
+            "SELECT s.id,s.status,s.created_at,s.payload,e.assignee,e.revision FROM store_requests s LEFT JOIN order_events e ON e.order_id=s.id AND e.revision=(SELECT max(revision) FROM order_events WHERE order_id=s.id) WHERE s.kind='order' ORDER BY s.created_at DESC,s.id"
+          ).all();
+          return response({ orders: orders.results.map(row => ({ ...publicRecord(row), assignee: row.assignee || "", revision: row.revision || 0 })) });
+        }
+        if (request.method === "PATCH") {
+          const { id, revision, previousStatus, status, assignee, note } = await readJson(request);
+          if (typeof id !== "string" || !Number.isSafeInteger(revision) || revision < 0 ||
+              !["received", "reviewed", "closed"].includes(status) || typeof previousStatus !== "string" ||
+              typeof assignee !== "string" || assignee.length > 120 || typeof note !== "string" || note.length > 2000)
+            throw new RequestError(400, "Check the order update.");
+          const saved = await env.DB.prepare(
+            "INSERT INTO order_events(order_id,revision,status,assignee,note,actor,created_at) SELECT id,?,?,?,?,?,? FROM store_requests WHERE kind='order' AND id=? AND status=? AND (status!='closed' OR ?='closed') AND coalesce((SELECT max(revision) FROM order_events WHERE order_id=?),0)=?"
+          ).bind(revision+1,status,assignee.trim(),note.trim(),me.owner,Date.now(),id,previousStatus,status,id,revision).run();
+          if (!saved.meta.changes) throw new RequestError(409, "Order changed. Refresh the queue before saving.");
+          return response({ ok: true });
+        }
+        throw new RequestError(405, "Unsupported order operation.");
+      }
       if (path === "/api/review" && !me.canReview)
         throw new RequestError(403, "Reviewer access is required.");
       if (
@@ -237,10 +276,13 @@ export function makeStore(products) {
           : path === "/api/contact"
             ? "contact"
             : "enquiry";
+      const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
+      if (email.length > 254 || !/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(email))
+        throw new RequestError(400,"Enter a valid email address.");
       let payload;
       if (kind === "order") payload = priceOrder(body, catalog);
       else if (kind === "contact") {
-        const email = typeof body.email === "string" ? body.email.trim() : "";
+
         const message =
           typeof body.message === "string" ? body.message.trim() : "";
         if (
@@ -268,14 +310,19 @@ export function makeStore(products) {
           quantity: quantity(body.quantity, 100000),
         };
       }
+      payload.email = email;
       const key = body.requestId.toLowerCase();
+      const recent = await env.DB.prepare(
+        "SELECT count(*) AS n FROM store_requests WHERE created_at>? AND (owner=? OR json_extract(payload,'$.email')=?) AND request_key!=?"
+      ).bind(Date.now()-3600000,me.owner,email,key).all();
+      if (recent.results[0].n >= 12) throw new RequestError(429,"Too many requests. Please try later.");
       const hash = await digest(
         JSON.stringify(
           kind === "order"
-            ? payload.items.map((i) => [i.productId, i.packIndex, i.quantity])
+            ? [email, payload.items.map((i) => [i.productId, i.packIndex, i.quantity])]
             : kind === "contact"
               ? [payload.email, payload.topic, payload.message]
-              : [payload.productId, payload.quantity],
+              : [email, payload.productId, payload.quantity],
         ),
       );
       const id =
@@ -302,6 +349,7 @@ export function makeStore(products) {
           409,
           "The request changed. Review the updated details and submit again.",
         );
+      await deliver(env,row.id);
       return response(
         { [kind]: publicRecord(row) },
         row.id === id ? 201 : 200,

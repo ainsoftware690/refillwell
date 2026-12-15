@@ -1,3 +1,4 @@
+import { deliver } from "./mail.mjs";
 // Small retrieval model for store navigation. Only approved catalog facts enter replies.
 const helpTopics = [
  ["shipping delivery ship arrive tracking address return refund parcel", "See Delivery and returns for the published terms. Ask an agent to confirm availability and timing for your region."],
@@ -35,7 +36,7 @@ export async function supportChat({request, env, me, path, products, response, r
  const run=(sql,...args)=>db.prepare(sql).bind(...args).run();
  const desk=path==="/api/chat/desk";
  if(desk && !role) fail(403,"Sign in with an authorized support account.");
- if(request.method==="GET" && desk && !new URL(request.url).searchParams.has("id")) return response({tickets:await select("SELECT id,name,status,delivery,created FROM support_chats WHERE status IN ('waiting','agent') OR (status='closed' AND delivery='pending') ORDER BY created DESC LIMIT 100")});
+ if(request.method==="GET" && desk && !new URL(request.url).searchParams.has("id")) return response({tickets:await select("SELECT id,name,status,delivery,created FROM support_chats ORDER BY CASE WHEN status IN ('waiting','agent') THEN 0 ELSE 1 END, created DESC LIMIT 100")});
  const body=request.method==="POST" ? await readJson(request) : {};
  const id=body.id || new URL(request.url).searchParams.get("id");
  const get=async()=> (await select("SELECT * FROM support_chats WHERE id=? AND (owner=? OR ?=1)",id,me.owner,desk?1:0))[0];
@@ -47,7 +48,7 @@ export async function supportChat({request, env, me, path, products, response, r
    const source=await digest(request.headers.get("cf-connecting-ip") || me.owner);
    const initial=[{role:"Assistant",text:"Welcome! Ask a catalog question or choose Connect to an agent.",at:Date.now()}];
    await run("INSERT OR IGNORE INTO support_chats(id,owner,origin_key,email,name,phone,status,messages,created) SELECT ?,?,?,?,?,?,'assistant',?,? WHERE (SELECT COUNT(*) FROM support_chats WHERE (email=? OR owner=? OR origin_key=?) AND created>?)<8",id,me.owner,source,email,name,phone,JSON.stringify(initial),Date.now(),email,me.owner,source,Date.now()-86400000);
-   const row=await get(); if(!row) fail(429,"Unable to start another ticket. Please try later."); return view(row);
+   const row=await get(); if(!row) fail(429,"Unable to start another ticket. Please try later."); await deliver(env,id); return view(row);
  }
  if(!id) fail(400,"Choose a ticket.");
  let row=await get(); if(!row) fail(404,"Ticket unavailable.");
@@ -58,13 +59,7 @@ export async function supportChat({request, env, me, path, products, response, r
    if(action==="retry" && row.status!=="closed") fail(409,"Close this chat first.");
    await run("UPDATE support_chats SET status='closed',revision=revision+1 WHERE id=? AND status!='closed'",id);
    row=await get();
-   if(row.delivery==="pending" && env.RESEND_API_KEY && env.CHAT_FROM_EMAIL && env.CHAT_CONTACT_EMAIL){
-     const transcript=JSON.parse(row.messages).map(m=>new Date(m.at).toISOString()+"  "+m.role+": "+m.text).join("\n\n");
-     try {
-       const sent=await fetch("https://api.resend.com/emails",{method:"POST",headers:{Authorization:"Bearer "+env.RESEND_API_KEY,"Content-Type":"application/json","Idempotency-Key":"transcript/"+id},body:JSON.stringify({from:env.CHAT_FROM_EMAIL,to:[row.email],...(row.email!==env.CHAT_CONTACT_EMAIL.toLowerCase()?{bcc:[env.CHAT_CONTACT_EMAIL]}:{}),subject:"Refillwell chat transcript · "+id,text:"Ticket "+id+"\n\n"+transcript})});
-       if(sent.ok) await run("UPDATE support_chats SET delivery='submitted' WHERE id=?",id);
-     } catch { /* Pending transcripts remain available for retry in the desk. */ }
-   }
+   await deliver(env,id);
    return view(await get());
  }
  if(row.status==="closed") fail(409,"This chat is closed.");

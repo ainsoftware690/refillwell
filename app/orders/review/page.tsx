@@ -153,7 +153,7 @@ export default function Review() {
                 <RequestItems order={item.order} />
               ) : (
                 <p className="rw-desc">
-                  {item.enquiry.name} · Quantity requested:{" "}
+                  {item.enquiry.email} · {item.enquiry.name} · Quantity requested:{" "}
                   {item.enquiry.quantity}
                 </p>
               )}
